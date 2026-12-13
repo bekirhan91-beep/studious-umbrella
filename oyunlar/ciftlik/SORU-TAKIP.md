@@ -73,4 +73,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 68 | Ürün kalitesi (süt, yumurta yıldızları) olsun mu? | Evet, 1-5 yıldız kalite |
 | 69 | Piyasa fiyatları oyunda değişsin mi? | Mevsime göre dalgalansın |
 | 70 | Dedenin defteri içinde neler olsun? | Hepsi bir arada |
-| 71 | Hayvan hırsızlığı / tehlikeler (tilki dışında) olsun mu? | (soruldu) |
+| 71 | Hayvan hırsızlığı / tehlikeler (tilki dışında) olsun mu? | Kurt + hayvan hırsızı (çit, kilit, kamera, köpekler korur) |
+| 72 | Çiftliği süsleme (çiçek, çit, yol) olsun mu? | (soruldu) |
