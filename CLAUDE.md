@@ -7,7 +7,8 @@ Bu depo Bekir'in bulutta çalışan kişisel ajanlarının evi.
    Ayrıca `dersler.md` (eski ofisten öğrenilen dersler) ve gerekiyorsa `ilgi-alanlari.md` (merak ettiği konular).
 2. Kendi talimat dosyasını `ajanlar/` içinden oku.
 3. Yeni bir konuya girmeden önce `arastirmalar/INDEX.md` içinde daha önce araştırılmış mı bak.
-4. İş bitince `ofis/durum.json` içinde kendi satırını güncelle (son çalışma zamanı, sonuç, kısa özet).
+4. Ağır ama basit işleri (uzun özet, ayıklama, çeviri) bilgisayar açıksa Gemini'ye yaptır: `ofis/omniroute.md`. Karar, plan ve rakam kontrolü Claude'da kalır.
+5. İş bitince `ofis/durum.json` içinde kendi satırını güncelle (son çalışma zamanı, sonuç, kısa özet).
 
 ## Ajanlar
 | Ajan | Dosya | Ne yapar |
