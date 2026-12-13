@@ -25,6 +25,7 @@ Son güncelleme: 13 Aralık 2026. Akvaryum oyunu beklemede; şimdi çiftlik.
 - Başka yapay zekâlara sormak için tek parça özet: `PLAN-OZETI.md`.
 - Plan Gemini ve ChatGPT'ye soruldu, özet `DIS-GORUSLER.md`. **Süreler kararı (16:34): kısaltılmış oyun süreleri.** Gerçek sıralama korunur (inek > koyun > köpek > tavuk), bekleme kısalır.
   Taslak (gerçek zaman): inek gebeliği 4 gün, koyun 2,5 gün, köpek 1 gün, tavuk kuluçkası 3 saat; buzağı yetişkinliği 6 gün, kuzu 3 gün, civciv 1 gün; süt dönemi 5 gün + 1 gün kuru. Takvim yine 1 saat = 1 gün, mevsimler gerçek takvimde.
+- **Platform: önce telefon, sonra bilgisayar (Steam).**
 - **Oyunun adı: "Dedemin Çiftliği"** (16:35). Ekonomi: TL, 2026 fiyatlarından başlar ama oyunun kendi pazarı var (enflasyonu takip etmez);
   ilk büyük hedef muhtarın tanıştırdığı ucuz, yaşlıca sağmal inek "Sarıkız"; kazanç yolları çeşitli (sipariş, panayır, yavru, ürün işleme).
 - Bekir soruları **tek tek tıklanabilir kartlarla** cevaplamak istiyor. `sorular.html` sırasıyla soruluyor; cevaplar 3b'deki Claude kararlarının yerine geçer.
@@ -129,6 +130,7 @@ Akvaryum TASARIM.md 6. bölümle aynı: link → Android APK → Google Play kap
 | 13.12.2026 | Akvaryumdaki tüm temel kararlar çiftlik için de geçerli. Ürün satışı, çoban köpeği, yem satın alma (tarla sonra), gerçek TL fiyatları. |
 | 13.12.2026 | Hedef para değil, **çok sevilen bir oyun**. Animasyon ve etkileşimler buna göre. |
 | 13.12.2026 | Detaylı oyun olacak, basit değil. Bekir tüm kararları Claude'a bıraktı (3b). İleride destek ajanları bağlanacak (3c). |
+| 13.12.2026 | Platform hedefi: önce telefon (Android, iPhone), sonra bilgisayar (Steam). Godot bu yüzden güçlü aday. |
 | 13.12.2026 | Oyunun adı "Dedemin Çiftliği". Ekonomi oyun içinde dengelenir, başlangıç gerçek 2026 fiyatları. |
 | 13.12.2026 | Hayvan süreleri gerçek değil, kısaltılmış oyun süreleri (sıralama gerçekçi). |
 | 13.12.2026 | 8 köylü karakter ve köylülerle ilişki puanı. |
