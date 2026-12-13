@@ -63,4 +63,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 58 | Veteriner nasıl çalışsın? | İkisi birden (basit işler oyuncu, teşhis veteriner) |
 | 59 | Yem nasıl verilsin? | İkisi birden (elle→otomatik + rasyon ayarı) |
 | 60 | Çiftlik temizliği (gübre, ahır) nasıl olsun? | Temizlik + gübre değerli (tarla, satış, biyogaz) |
-| 61 | Traktör ve araçlar oyunda olsun mu? | (soruldu) |
+| 61 | Traktör ve araçlar oyunda olsun mu? | İkisi de (sürülebilir + otomatik) |
+| 62 | Köyde para dışı yardımlaşma (imece) olsun mu? | (soruldu) |
