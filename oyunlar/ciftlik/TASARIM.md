@@ -9,7 +9,12 @@ Son güncelleme: 13 Aralık 2026. Akvaryum oyunu beklemede; şimdi çiftlik.
   110 geliştirme listesi (`GELISTIRMELER.md`).
 - Bekir'in son istekleri: çok detaylı, gelişmiş, **arayüzü mükemmel** bir oyun; sevilmesi paradan önemli; ileride destek ajanları bağlanacak.
 - Arayüz tarzı seçildi: **sıcak köy tarzı** (ahşap tabela butonlar, defter gibi menüler). Şimdi ekran ekran konuşuluyor.
-- Sıradaki konuşma konuları: (1) arayüz ekranları (ana ekran, hayvan kartı, pazar), (2) ilerleme zinciri ve kademeler, (3) hayvanların karakteri ve animasyonları, (4) köy haritası ve köylüler.
+- Ana ekran taslağı onaylandı (16:23): üstte ahşap tabela (TL, tarih/mevsim, saat, gece gaz lambası); altta 5 tahta düğme
+  (Pazar, İnşa, Hayvanlarım, Depo, Köy) ve kırmızı mühür bildirimi; hayvana dokununca kayan kâğıt kart (portre, ad, yaş, huy, kalpler,
+  ihtiyaçlar, Sev/Fırçala/Sağ); pazar eski alışveriş defteri (kurşun kalem, üstü çizilen fiyatlar); bildirimler Paşa'nın konuşma balonuyla.
+  Bilgi gösterimi: **karışım** (önce simge, karta dokununca sayılar).
+- Sıradaki: hayvanların karakteri ve animasyonları. Sonra ilerleme zinciri, köy haritası.
+- Eski liste: (1) arayüz ekranları (ana ekran, hayvan kartı, pazar), (2) ilerleme zinciri ve kademeler, (3) hayvanların karakteri ve animasyonları, (4) köy haritası ve köylüler.
 - Kredi biterse: bu bölümü oku, Bekir'e son sorduğun soruyu hatırlat ve oradan devam et.
 - Not: 3D deneme kodu için Three.js 0.170 seçildi (henüz kod yok).
 
@@ -107,6 +112,7 @@ Akvaryum TASARIM.md 6. bölümle aynı: link → Android APK → Google Play kap
 | 13.12.2026 | Akvaryumdaki tüm temel kararlar çiftlik için de geçerli. Ürün satışı, çoban köpeği, yem satın alma (tarla sonra), gerçek TL fiyatları. |
 | 13.12.2026 | Hedef para değil, **çok sevilen bir oyun**. Animasyon ve etkileşimler buna göre. |
 | 13.12.2026 | Detaylı oyun olacak, basit değil. Bekir tüm kararları Claude'a bıraktı (3b). İleride destek ajanları bağlanacak (3c). |
+| 13.12.2026 | Ana ekran taslağı onaylandı; bilgi önce simge, dokununca sayı. |
 | 13.12.2026 | Arayüz tarzı: sıcak köy tarzı (ahşap, kumaş, el yazısı dokunuşlar). |
 | 13.12.2026 | Kodlama durduruldu: önce bol konuşma, tasarım olgunlaşınca oyuna dökülecek. 110 geliştirmelik ilerleme listesi (süt zinciri, mandıra, biyogaz...) hazırlandı. Hedef: çok detaylı, arayüzü mükemmel. |
 | 13.12.2026 | Köy haritası: para kazandıkça açılan araziler, kademe kademe büyüyen çiftlik. |
