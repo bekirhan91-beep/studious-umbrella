@@ -27,4 +27,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 22 | Mevsimler oyunu nasıl etkilesin? | Çok etkilesin (kış stoku, yaz merası, ilkbahar doğumlar) |
 | 23 | Tarla ve ekim ne zaman gelsin? | Orta seviyede açılsın |
 | 24 | Köpek Paşa'nın en önemli işi ne olsun? | Hepsi: koruma, sürü toplama, dostluk (maskot) |
-| 25 | Hangi hayvanlar ilk sürümde olsun? | (soruldu) |
+| 25 | Hangi hayvanlar ilk sürümde olsun? | Tavuk, inek, koyun, Paşa |
+| 26 | Köylülerle konuşma nasıl olsun? | (soruldu) |
