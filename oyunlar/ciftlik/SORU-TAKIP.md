@@ -17,4 +17,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 12 | İnek sağımı nasıl olsun? | Önce elle (mini oyun), sonra makine |
 | 13 | Hayvanlar et için kasaba satılabilsin mi? | Sadece canlı satış |
 | 14 | Kırkım (koyun yünü kırpma) nasıl olsun? | Kırkım günü şenliği (imece) |
-| 15 | Tilki tavuklara ne yapabilsin? | (soruldu) |
+| 15 | Tilki tavuklara ne yapabilsin? | Tavuk da kaçırabilir (kümes açık ve Paşa uzaktaysa, nadiren) |
+| 16 | Hastalıklar ne kadar detaylı olsun? | (soruldu) |
