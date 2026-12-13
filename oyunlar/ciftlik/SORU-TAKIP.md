@@ -55,4 +55,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 50 | Oyunda yemek pişirme / peynir-yoğurt yapımı olsun mu? | Evet, mini oyunla |
 | 51 | Oyuncu kendi ürünlerini köy pazarında tezgâhta satsın mı? | İkisi de (toptancı hızlı-ucuz, tezgâh pahalı-yavaş) |
 | 52 | Hayvanların duyguları ve kişiliği nasıl görünsün? | Beden dili + küçük ikon |
-| 53 | Hayvanlarla nasıl etkileşilsin (sevme, fırçalama, oyun)? | (soruldu) |
+| 53 | Hayvanlarla nasıl etkileşilsin (sevme, fırçalama, oyun)? | Zengin dokunmatik |
+| 54 | Oyunun ilk 30 dakikası (eğitim) nasıl olsun? | (soruldu) |
