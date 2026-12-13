@@ -102,4 +102,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 97 | Hasat nasıl yapılsın (orak, biçerdöver)? | Orakla kaydır, sonra makine |
 | 98 | Üretim binaları (peynirhane, yem karma) bekleme sırası olsun mu? | Evet, sıra + yükseltme |
 | 99 | Depo / ambar kapasitesi sınırlı olsun mu? | Sınırlı + büyütülebilir |
-| 100 | Arazi satın alırken bölgeler farklı olsun mu (çayır, dere kenarı, tepe)? | (soruldu) |
+| 100 | Arazi satın alırken bölgeler farklı olsun mu (çayır, dere kenarı, tepe)? | Evet, her arazi farklı |
+| 101 | Çiftlik binaları yükseltilsin mi (ahır 1→2→3)? | (soruldu) |
