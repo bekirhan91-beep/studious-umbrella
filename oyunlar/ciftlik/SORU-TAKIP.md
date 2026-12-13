@@ -36,4 +36,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 31 | İşlenmiş ürünler (peynir, tereyağı) ne zaman gelsin? | Evde küçük başla (yoğurt, tereyağı), mandıraya büyü |
 | 32 | Hava durumu ne kadar çeşitli olsun? | Zengin + nadir afetler (önceden haber verilir) |
 | 33 | Arkadaşların çiftliğini ziyaret olsun mu? | Evet, ileride (internetle) |
-| 34 | Fotoğraf modu olsun mu? | (soruldu) |
+| 34 | Fotoğraf modu olsun mu? | Evet, albüm + paylaş |
+| 35 | İşçi ve çoban tutulabilsin mi? | (soruldu) |
