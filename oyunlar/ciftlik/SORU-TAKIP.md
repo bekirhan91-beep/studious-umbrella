@@ -10,4 +10,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 5 | Kamera ve oyuncu karakteri nasıl olsun? | İkisi arasında geçiş (kuş bakışı + karakterle yürüme) |
 | 6 | Grafik tarzı nasıl olsun? | Yarı gerçekçi, sıcak 3D |
 | 7 | Telefon yatay mı dikey mi tutulsun? | Yatay |
-| 8 | Başlangıç çiftliği ne kadar büyük olsun? | (soruldu) |
+| 8 | Başlangıç çiftliği ne kadar büyük olsun? | Eski ahırlı orta çiftlik (bakımsız ahır + mera) |
+| 9 | Çiftlik kaç kademede büyüsün? | (soruldu) |
