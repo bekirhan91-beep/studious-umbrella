@@ -3,4 +3,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 
 | # | Soru | Cevap |
 |---|---|---|
-| 1 | Hedef oyuncu kim? | (soruldu) |
+| 1 | Hedef oyuncu kim? | Ailece herkes |
+| 2 | Köy hangi bölgeden esinlensin? | (soruldu) |
