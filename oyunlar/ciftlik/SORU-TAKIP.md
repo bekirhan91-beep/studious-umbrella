@@ -91,4 +91,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 86 | Koyunları meraya otlatmaya götürmek olsun mu? | Evet, Paşa ile otlatma |
 | 87 | Yün ne işe yarasın (satış, halı-kilim dokuma)? | Satış + dokuma tezgâhı (kilim, çorap) |
 | 88 | Tavuklarda kuluçka (civciv çıkarma) nasıl olsun? | Gurk tavuk + kuluçka makinesi |
-| 89 | Tavuklar serbest mi gezsin, kümeste mi kalsın? | (soruldu) |
+| 89 | Tavuklar serbest mi gezsin, kümeste mi kalsın? | Oyuncu seçsin (serbest: az+değerli, kümes: çok+ucuz) |
+| 90 | Oyunun ana ekranında hangi bilgiler sürekli görünsün? | (soruldu) |
