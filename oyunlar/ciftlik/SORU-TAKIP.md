@@ -89,4 +89,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 84 | Akrabalı yetiştirme (aynı soydan eşleşme) zarar versin mi? | Evet, uyarı + zayıf yavru riski |
 | 85 | Kışlık yem stoku (silaj, saman deposu) önemli olsun mu? | Evet, kışa hazırlık |
 | 86 | Koyunları meraya otlatmaya götürmek olsun mu? | Evet, Paşa ile otlatma |
-| 87 | Yün ne işe yarasın (satış, halı-kilim dokuma)? | (soruldu) |
+| 87 | Yün ne işe yarasın (satış, halı-kilim dokuma)? | Satış + dokuma tezgâhı (kilim, çorap) |
+| 88 | Tavuklarda kuluçka (civciv çıkarma) nasıl olsun? | (soruldu) |
