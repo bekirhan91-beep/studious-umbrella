@@ -23,6 +23,7 @@ Son güncelleme: 13 Aralık 2026. Akvaryum oyunu beklemede; şimdi çiftlik.
   Kahveci Osman (dedikodu = fiyat ve tilki ipuçları), Çoban Ali, Mehmet Usta (marangoz), rakip Kadir Ağa (panayır rakibi, sonunda geçilir).
   **Köylülerle ilişki puanı var** (yardım ettikçe indirim ve özel görev).
 - Başka yapay zekâlara sormak için tek parça özet: `PLAN-OZETI.md`.
+- Plan Gemini ve ChatGPT'ye soruldu, özet `DIS-GORUSLER.md`. Bekir'e soruldu: gerçek süreler mi, oyun için kısaltılmış süreler mi?
 - Sıradaki: ilerleme zinciri ve kademeler, köy haritası.
 - (eski) hayvanların karakteri ve animasyonları. Sonra ilerleme zinciri, köy haritası.
 - Eski liste: (1) arayüz ekranları (ana ekran, hayvan kartı, pazar), (2) ilerleme zinciri ve kademeler, (3) hayvanların karakteri ve animasyonları, (4) köy haritası ve köylüler.
