@@ -130,6 +130,7 @@ Akvaryum TASARIM.md 6. bölümle aynı: link → Android APK → Google Play kap
 | 13.12.2026 | Akvaryumdaki tüm temel kararlar çiftlik için de geçerli. Ürün satışı, çoban köpeği, yem satın alma (tarla sonra), gerçek TL fiyatları. |
 | 13.12.2026 | Hedef para değil, **çok sevilen bir oyun**. Animasyon ve etkileşimler buna göre. |
 | 13.12.2026 | Detaylı oyun olacak, basit değil. Bekir tüm kararları Claude'a bıraktı (3b). İleride destek ajanları bağlanacak (3c). |
+| 13.12.2026 | **Genetik/DNA sistemi** (Bekir: "soy gelişimi önemli, kayıt tutulsun, iyi genler iyi hayvanlar"): her hayvanın genleri var (renk/desen, süt verimi, yağ oranı, sağlık/dayanıklılık, büyüme hızı, huy eğilimi, boy). Yavru her genin bir kopyasını anneden, birini babadan alır; baskın/çekinik özellikler, nadir mutasyonlar. Soy kütüğü (en az 3 kuşak), genetik değer puanı, damızlık belgesi; elit boğa sperması bu sistemle anlam kazanır; akraba eşleşmesi sağlık genlerini bozar. |
 | 13.12.2026 | Platform hedefi: önce telefon (Android, iPhone), sonra bilgisayar (Steam). Godot bu yüzden güçlü aday. |
 | 13.12.2026 | Oyunun adı "Dedemin Çiftliği". Ekonomi oyun içinde dengelenir, başlangıç gerçek 2026 fiyatları. |
 | 13.12.2026 | Hayvan süreleri gerçek değil, kısaltılmış oyun süreleri (sıralama gerçekçi). |
