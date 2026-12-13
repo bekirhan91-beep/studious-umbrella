@@ -80,4 +80,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 75 | Devlet destekleri ve evrak işleri (küpe, kayıt) olsun mu? | Hafif ve eğlenceli |
 | 76 | Köy haritasında hangi yerler olsun? | Sadece yemci + muhtar açık, gerisi zamanla |
 | 77 | Köyde nasıl gezilsin (yürüyerek, araçla, harita)? | Yürü veya sür, sonra hızlı yolculuk |
-| 78 | Oyunda gizli şeyler / sürprizler olsun mu? | (soruldu) |
+| 78 | Oyunda gizli şeyler / sürprizler olsun mu? | Evet, dedenin sırları |
+| 79 | Hayvanlara isim verilsin mi, nasıl? | (soruldu) |
