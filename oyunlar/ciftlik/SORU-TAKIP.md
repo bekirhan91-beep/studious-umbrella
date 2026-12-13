@@ -52,4 +52,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 47 | Tarlada neler ekilsin (yem bitkileri mi, sebze-meyve de mi)? | Yem + bahçe sebzesi |
 | 48 | Hava durumu ve gece-gündüz nasıl olsun? | Etkili ama yumuşak |
 | 49 | Hayvanlar ölebilsin mi? | Yaşlılık + uzun ihmal (öncesinde çok uyarı) |
-| 50 | Oyunda yemek pişirme / peynir-yoğurt yapımı olsun mu? | (soruldu) |
+| 50 | Oyunda yemek pişirme / peynir-yoğurt yapımı olsun mu? | Evet, mini oyunla |
+| 51 | Oyuncu kendi ürünlerini köy pazarında tezgâhta satsın mı? | (soruldu) |
