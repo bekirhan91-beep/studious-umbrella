@@ -68,4 +68,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 63 | Kredi / borç alma oyunda olsun mu? | Banka altyapısı olsun, şimdilik kredi vermesin |
 | 64 | Oyun saati ve uyku: karakter uyusun mu? | Hayır, enerji yok |
 | 65 | Hayvan sayısına sınır olsun mu (ahır kapasitesi)? | Evet, gerçekçi kapasite (kalabalık = stres) |
-| 66 | Paşa'dan başka köpek/kedi olsun mu? | (soruldu) |
+| 66 | Paşa'dan başka köpek/kedi olsun mu? | Kedi + ek çoban köpekleri (Paşa lider) |
+| 67 | Kuzu/buzağı biberonla beslensin mi? | (soruldu) |
