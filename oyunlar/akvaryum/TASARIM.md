@@ -13,7 +13,7 @@ Son güncelleme: 13 Aralık 2026. Bu belge oyunun ortak defteri. Her konuşmadan
 
 ## 3. Karar bekleyen sorular (Bekir'e)
 1. **Görünüm:** 2D (şimdiki gibi, yandan cam görünüm) mı, 3D (tankın etrafında dönebilme) mi?
-2. **Oyunun hissi:** rahatlatıcı (ölüm yok, stres yok) mı, gerçekçi (yanlış bakarsan balık ölür) mü?
+2. ~~Oyunun hissi~~ → gerçekçi (cevaplandı)
 3. **Para modeli:** tek seferlik ücretli mi, ücretsiz + reklam mı, ücretsiz + oyun içi satın alma mı?
 4. **Hedef oyuncu:** çocuklar mı, akvaryum meraklısı yetişkinler mi, herkes mi?
 5. **İlk sürümde mutlaka olsun dediğin 3 şey** ne?
@@ -22,14 +22,15 @@ Son güncelleme: 13 Aralık 2026. Bu belge oyunun ortak defteri. Her konuşmadan
 - [ ] Gerçek su kimyası: amonyak, nitrit, nitrat, pH (sadeleştirilmiş)
 - [ ] Yeni tank "döngüsü": ilk günler su olgunlaşana kadar az balık
 - [ ] Tür uyumu: bazı balıklar birbirini kovalar / yer
-- [ ] Balıkların üremesi, yavru büyütme
+- [x] Balıkların üremesi, yavru büyütme (canlı doğuran / yumurtlayan ayrımı)
 - [ ] Hastalıklar (beyaz benek vb.) ve ilaç verme
 - [ ] Tank boyutları: 30 L, 60 L, 200 L, deniz akvaryumu
-- [ ] Deniz tankı: mercanlar, palyaço balığı, anemon
+- [x] Deniz tankı: mercanlar, palyaço balığı, anemon (tatlı sudan sonra)
 - [ ] Gerçek zaman: oyunu kapatınca da zaman akar, bildirim "balıkların acıktı"
 - [ ] Fotoğraf modu: tankının güzel bir fotoğrafını çekip paylaş
 - [ ] Görevler ve başarımlar ("ilk yavru", "30 gün temiz su")
-- [ ] Bitki büyümesi ve budama
+- [x] Canlı bitki çeşitleri, büyüme ve budama
+- [x] Aydınlatma çeşitleri (bitki büyümesini etkiler)
 - [ ] Rahatlatıcı müzik ve su sesi
 - [ ] Arkadaşların tankını ziyaret etme
 
@@ -72,3 +73,6 @@ Aşama aşama, en ucuzdan başlayarak:
 |---|---|
 | 13.12.2026 | Oyun gerçekçi akvaryum olacak, App Store ve Google Play'de yayınlanacak. |
 | 13.12.2026 | Oyun adım adım, fikir alışverişiyle yazılacak. |
+| 13.12.2026 | Oyunda tatlı su ve tuzlu su akvaryumu olacak. **Önce tatlı su** ile başlanacak. |
+| 13.12.2026 | Hedef: mümkün olan tüm balık türlerini eklemek. Canlı doğuranlar (lepistes vb.) ve yumurtlayanlar ayrı üreme davranışıyla. |
+| 13.12.2026 | Canlı bitki çeşitleri ve aydınlatma seçenekleri gerçekçi olacak. Oyunun hissi: **gerçekçi**. |
