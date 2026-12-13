@@ -14,4 +14,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 9 | Çiftlik kaç kademede büyüsün? | Kademe yok, 1-100 seviye sistemi |
 | 10 | Yeni araziler nasıl açılsın? | Seviye + para |
 | 11 | Binalar nasıl yerleştirilsin? | Serbest yerleştirme |
-| 12 | İnek sağımı nasıl olsun? | (soruldu) |
+| 12 | İnek sağımı nasıl olsun? | Önce elle (mini oyun), sonra makine |
+| 13 | Hayvanlar et için kasaba satılabilsin mi? | (soruldu) |
