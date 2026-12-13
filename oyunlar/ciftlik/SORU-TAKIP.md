@@ -95,4 +95,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 90 | Oyunun ana ekranında hangi bilgiler sürekli görünsün? | Orta: para, saat, hava + seviye, defter |
 | 91 | Seviye atlayınca ne olsun? | Küçük kutlama + yenilikler (20/45/70'te büyük sahne) |
 | 92 | Tecrübe puanı (XP) nereden gelsin? | Her emekten biraz (sevmek dahil) |
-| 93 | Hayvanlar oyuncuyu tanısın mı (yaklaşınca koşup gelsin)? | (soruldu) |
+| 93 | Hayvanlar oyuncuyu tanısın mı (yaklaşınca koşup gelsin)? | Tanıma olmasın |
+| 94 | Gece çiftlik nasıl görünsün (fener, ay ışığı)? | (soruldu) |
