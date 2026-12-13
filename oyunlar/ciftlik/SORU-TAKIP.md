@@ -98,4 +98,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 93 | Hayvanlar oyuncuyu tanısın mı (yaklaşınca koşup gelsin)? | Tanıma olmasın |
 | 94 | Gece çiftlik nasıl görünsün (fener, ay ışığı)? | Loş ve şirin |
 | 95 | Kontroller Hay Day gibi dokun-sürükle mi olsun? | Evet, Hay Day gibi (yürüme/sürme isteğe bağlı ek) |
-| 96 | Sipariş panosu (köylü siparişleri) nasıl olsun? | (soruldu) |
+| 96 | Sipariş panosu (köylü siparişleri) nasıl olsun? | İkisi birden (köylü panosu + süt kamyonu) |
+| 97 | Hasat nasıl yapılsın (orak, biçerdöver)? | (soruldu) |
