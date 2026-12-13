@@ -93,4 +93,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 88 | Tavuklarda kuluçka (civciv çıkarma) nasıl olsun? | Gurk tavuk + kuluçka makinesi |
 | 89 | Tavuklar serbest mi gezsin, kümeste mi kalsın? | Oyuncu seçsin (serbest: az+değerli, kümes: çok+ucuz) |
 | 90 | Oyunun ana ekranında hangi bilgiler sürekli görünsün? | Orta: para, saat, hava + seviye, defter |
-| 91 | Seviye atlayınca ne olsun? | (soruldu) |
+| 91 | Seviye atlayınca ne olsun? | Küçük kutlama + yenilikler (20/45/70'te büyük sahne) |
+| 92 | Tecrübe puanı (XP) nereden gelsin? | (soruldu) |
