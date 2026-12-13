@@ -1,6 +1,16 @@
 # Araştırma arşivi
 
-Her araştırma bir satır. Ajanlar yeni bir işe başlamadan önce burada arar.
+Her araştırma bir satır. Ajanlar yeni bir işe başlamadan önce burada arar. Eski ofisten (Ofisim) taşınanlar "eski-ofis" etiketli.
 
 | Tarih | Konu | Etiketler | Sonuç (tek cümle) | Dosya |
 |---|---|---|---|---|
+| 2026-11-29 | Han 3D Trendyol mağaza araştırması | han3d, trendyol, eski-ofis | Trendyol sayfaları 403 verdi, mağaza verisi alınamadı; veri tarayıcıdan alınmalı. | [dosya](2026-11-29-han3d-trendyol-magaza.md) |
+| 2026-11-29 | 3D baskı rakip analizi | han3d, rakip, eski-ofis | Afyon'da yerel 3D baskı rakibi bulunamadı, rakipler hep çevrim içi. | [dosya](2026-11-29-3d-baski-rakip-analizi.md) |
+| 2026-11-29 | Mumluk ürün fikirleri | han3d, mumluk, urun, eski-ofis | Lale Taç, Anadolu Fener Gölge, Katman Dalgası; maliyet onayı bekliyor. | [dosya](2026-11-29-mumluk-urun-fikirleri.md) |
+| 2026-11-30 | Anahtarlık satışı video araştırması | han3d, anahtarlik, youtube, eski-ofis | YouTube'daki 3 videodan anahtarlık maliyet ve elden satış dersleri. | [dosya](2026-11-30-anahtarlik-video-arastirmasi.md) |
+| 2026-11-30 | Han 3D trend ve kampanya fikirleri | han3d, trend, kampanya, eski-ofis | Yeni ürün ve kampanya fikirleri; kütüphanedeki kâr girdileri dış kaynakla çelişiyor. | [dosya](2026-11-30-han3d-trend-fikirleri.md) |
+| 2026-11-30 | Instagram trend fırsatları | han3d, instagram, eski-ofis | Girişsiz Instagram verisi çok az; 3 fırsat taslağı çıkarıldı. | [dosya](2026-11-30-instagram-trend-firsatlari.md) |
+| 2026-11-30 | Maliyet ve verimlilik fikirleri | han3d, maliyet, iade, eski-ofis | 30 günde 83 paket, iade oranı %21; iade ve kargo maliyeti en büyük kaçak. | [dosya](2026-11-30-maliyet-verimlilik-fikirleri.md) |
+| 2026-12-01 | Keşif: Trendyol API v2 ve diğerleri | kesif, trendyol, n8n, eski-ofis | n8n yetki hatası büyük ihtimalle Trendyol API v2 geçişinden. | [dosya](2026-12-01-kesif-1.md) |
+| 2026-12-01 | Keşif 2: elmas segment vergisi, yapay zekâ | kesif, han-diamond, eski-ofis | ABD, Çin elmas segment testerelerine anti-damping vergisini 5 yıl uzattı. | [dosya](2026-12-01-kesif-2.md) |
+| 2026-12-02 | Keşif: ITC kararı, akvaryum, tarih | kesif, han-diamond, eski-ofis | ITC 30 Ekim'de kararı onayladı, Çin segmentine vergi sürüyor. | [dosya](2026-12-02-kesif.md) |
