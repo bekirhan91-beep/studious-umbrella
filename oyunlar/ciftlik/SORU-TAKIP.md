@@ -35,4 +35,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 30 | Başlangıç parası ve hayvanları nasıl olsun? | 250 bin TL, 4 tavuk, Paşa |
 | 31 | İşlenmiş ürünler (peynir, tereyağı) ne zaman gelsin? | Evde küçük başla (yoğurt, tereyağı), mandıraya büyü |
 | 32 | Hava durumu ne kadar çeşitli olsun? | Zengin + nadir afetler (önceden haber verilir) |
-| 33 | Arkadaşların çiftliğini ziyaret olsun mu? | (soruldu) |
+| 33 | Arkadaşların çiftliğini ziyaret olsun mu? | Evet, ileride (internetle) |
+| 34 | Fotoğraf modu olsun mu? | (soruldu) |
