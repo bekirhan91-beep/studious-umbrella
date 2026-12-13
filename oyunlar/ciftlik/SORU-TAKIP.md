@@ -45,4 +45,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 40 | Oyuncunun karakteri özelleştirilsin mi? | Kadın/erkek + kıyafet |
 | 41 | Diğer hayvanlar (keçi, at, arı, manda, kaz) ne zaman gelsin? | Güncellemelerle teker teker |
 | 42 | Oyunun hikâyesi nasıl başlasın? (tekrar) | Dededen kalan çiftlik (defter + ipuçları) |
-| 43 | Hayvanlara aksesuar (tasma, çan, kurdele) olsun mu? | (soruldu) |
+| 43 | Hayvanlara aksesuar (tasma, çan, kurdele) olsun mu? | Evet, süs + işe yarar |
+| 44 | Başarımlar (rozetler) olsun mu? | (soruldu) |
