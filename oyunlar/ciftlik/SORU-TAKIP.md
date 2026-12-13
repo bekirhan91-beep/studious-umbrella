@@ -71,5 +71,4 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 66 | Paşa'dan başka köpek/kedi olsun mu? | Kedi + ek çoban köpekleri (Paşa lider) |
 | 67 | Kuzu/buzağı biberonla beslensin mi? | Kendiliğinden büyüsün (oyuncu izler) |
 | 68 | Ürün kalitesi (süt, yumurta yıldızları) olsun mu? | Evet, 1-5 yıldız kalite |
-| 69 | Piyasa fiyatları oyunda değişsin mi? | Gerçek Türkiye fiyatı (sunucudan, enflasyon dahil) |
-| 70 | Dedenin defteri içinde neler olsun? | (soruldu) |
+| 69 | Piyasa fiyatları oyunda değişsin mi? | (soruldu) |
