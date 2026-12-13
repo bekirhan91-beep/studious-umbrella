@@ -51,4 +51,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 46 | Köy haritasında komşu çiftlikler (rakip/dost) olsun mu? | Ertelendi: online olunca tekrar sor (ticaret, rekabet) |
 | 47 | Tarlada neler ekilsin (yem bitkileri mi, sebze-meyve de mi)? | Yem + bahçe sebzesi |
 | 48 | Hava durumu ve gece-gündüz nasıl olsun? | Etkili ama yumuşak |
-| 49 | Hayvanlar ölebilsin mi? | (soruldu) |
+| 49 | Hayvanlar ölebilsin mi? | Yaşlılık + uzun ihmal (öncesinde çok uyarı) |
+| 50 | Et satışı / kesim oyunda olsun mu? | (soruldu) |
