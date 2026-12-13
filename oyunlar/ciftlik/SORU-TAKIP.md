@@ -41,4 +41,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 36 | Yaşlanan hayvanlara ne olsun? | Emeklilik ya da satış (oyuncu seçer) |
 | 37 | Köy panayırı ve yarışmalar olsun mu? | Her mevsim bir şenlik (yarışmalı, ödül kupa ve süs) |
 | 38 | Telefon bildirimleri nasıl olsun? | Oyuncu ayarlasın (varsayılan önemli anlar) |
-| 39 | Dedenin evinin içi oyunda olsun mu? | (soruldu) |
+| 39 | Dedenin evinin içi oyunda olsun mu? | Evet, onarılıp döşenen ev (anı evi) |
+| 40 | Oyuncunun karakteri özelleştirilsin mi? | (soruldu) |
