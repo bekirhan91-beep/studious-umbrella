@@ -97,4 +97,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 92 | Tecrübe puanı (XP) nereden gelsin? | Her emekten biraz (sevmek dahil) |
 | 93 | Hayvanlar oyuncuyu tanısın mı (yaklaşınca koşup gelsin)? | Tanıma olmasın |
 | 94 | Gece çiftlik nasıl görünsün (fener, ay ışığı)? | Loş ve şirin |
-| 95 | Kontroller Hay Day gibi dokun-sürükle mi olsun? | (soruldu) |
+| 95 | Kontroller Hay Day gibi dokun-sürükle mi olsun? | Evet, Hay Day gibi (yürüme/sürme isteğe bağlı ek) |
+| 96 | Sipariş panosu (köylü siparişleri) nasıl olsun? | (soruldu) |
