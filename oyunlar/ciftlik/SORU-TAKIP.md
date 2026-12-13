@@ -28,4 +28,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 23 | Tarla ve ekim ne zaman gelsin? | Orta seviyede açılsın |
 | 24 | Köpek Paşa'nın en önemli işi ne olsun? | Hepsi: koruma, sürü toplama, dostluk (maskot) |
 | 25 | Hangi hayvanlar ilk sürümde olsun? | Tavuk, inek, koyun, Paşa |
-| 26 | Köylülerle konuşma nasıl olsun? | (soruldu) |
+| 26 | Köylülerle konuşma nasıl olsun? | Seçmeli diyalog |
+| 27 | Görevler nasıl olsun? | (soruldu) |
