@@ -43,4 +43,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 38 | Telefon bildirimleri nasıl olsun? | Oyuncu ayarlasın (varsayılan önemli anlar) |
 | 39 | Dedenin evinin içi oyunda olsun mu? | Evet, onarılıp döşenen ev (anı evi) |
 | 40 | Oyuncunun karakteri özelleştirilsin mi? | Kadın/erkek + kıyafet |
-| 41 | Diğer hayvanlar (keçi, at, arı, manda, kaz) ne zaman gelsin? | (soruldu) |
+| 41 | Diğer hayvanlar (keçi, at, arı, manda, kaz) ne zaman gelsin? | Güncellemelerle teker teker |
+| 42 | Oyunun hikâyesi nasıl başlasın? (tekrar) | (soruldu) |
