@@ -114,6 +114,9 @@ Bekir: "zaman çok, oyunu kurarken bunları da düşünelim." Seçenekler:
 4. Destekçi paketi / sezon kartı: her mevsim yeni şenlik ve kıyafet.
 5. İsteğe bağlı reklam: oyuncu isterse izler, küçük ödül alır. Zorla reklam yok.
 6. **Online damızlık pazarı:** oyuncular birbirine soylu hayvan satar, oyun küçük komisyon alır (genetik sistem bunu değerli yapar).
+7. **Online etkinlikler** (Bekir, 13.12): hem eğlendirsin hem gelir getirsin. Fikirler: dünya çapında haftalık "en güzel inek" yarışması (oyuncular oylar),
+   ortak köy hedefi (tüm oyuncular birlikte 1 milyon litre süt toplar, herkes ödül alır), bayram ve yılbaşı özel etkinlikleri (sınırlı süreli süs ve kıyafet),
+   sezonluk panayır kartı (ücretsiz yol + ücretli süs yolu), canlı damızlık müzayedesi, fotoğraf yarışması. Etkinlik ödülleri kozmetik ve kupa; güç satılmaz.
 Kaçınılacaklar: para karşılığı hızlandırma, gerçek parayla güç satmak.
 Mimari notu: kayıt ve hayvan verisi (genler, soy kütüğü) baştan sunucuya taşınabilir ve hilesiz doğrulanabilir biçimde tasarlanacak; "Görüş bildir" kanalıyla aynı arka uç.
 
