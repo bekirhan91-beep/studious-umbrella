@@ -34,4 +34,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 29 | Oyun hangi dillerle çıksın? | Türkçe + İngilizce, sonra fazlası |
 | 30 | Başlangıç parası ve hayvanları nasıl olsun? | 250 bin TL, 4 tavuk, Paşa |
 | 31 | İşlenmiş ürünler (peynir, tereyağı) ne zaman gelsin? | Evde küçük başla (yoğurt, tereyağı), mandıraya büyü |
-| 32 | Hava durumu ne kadar çeşitli olsun? | (soruldu) |
+| 32 | Hava durumu ne kadar çeşitli olsun? | Zengin + nadir afetler (önceden haber verilir) |
+| 33 | Arkadaşların çiftliğini ziyaret olsun mu? | (soruldu) |
