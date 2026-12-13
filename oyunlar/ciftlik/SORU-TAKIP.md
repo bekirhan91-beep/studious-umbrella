@@ -49,4 +49,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 44 | Başarımlar (rozetler) olsun mu? | Evet, dedenin defterinde |
 | 45 | Süt zinciri (süt toplama, mandıra, biyogaz) hangi seviyelerde açılsın? | Yavaş: 20 / 45 / 70. seviye |
 | 46 | Köy haritasında komşu çiftlikler (rakip/dost) olsun mu? | Ertelendi: online olunca tekrar sor (ticaret, rekabet) |
-| 47 | Tarlada neler ekilsin (yem bitkileri mi, sebze-meyve de mi)? | (soruldu) |
+| 47 | Tarlada neler ekilsin (yem bitkileri mi, sebze-meyve de mi)? | Yem + bahçe sebzesi |
+| 48 | Hava durumu ve gece-gündüz nasıl olsun? | (soruldu) |
