@@ -78,4 +78,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 73 | Su kaynağı (kuyu, çeşme, sulama) oyunda önemli olsun mu? | Evet, su da yönetilsin |
 | 74 | Elektrik / enerji (jeneratör, güneş paneli) olsun mu? | Evet, fatura + güneş + biyogaz |
 | 75 | Devlet destekleri ve evrak işleri (küpe, kayıt) olsun mu? | Hafif ve eğlenceli |
-| 76 | Köy haritasında hangi yerler olsun? | (soruldu) |
+| 76 | Köy haritasında hangi yerler olsun? | Sadece yemci + muhtar açık, gerisi zamanla |
+| 77 | Köyde nasıl gezilsin (yürüyerek, araçla, harita)? | (soruldu) |
