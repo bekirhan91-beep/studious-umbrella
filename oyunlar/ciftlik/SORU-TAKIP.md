@@ -99,4 +99,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 94 | Gece çiftlik nasıl görünsün (fener, ay ışığı)? | Loş ve şirin |
 | 95 | Kontroller Hay Day gibi dokun-sürükle mi olsun? | Evet, Hay Day gibi; yürüme ve sürme yok |
 | 96 | Sipariş panosu (köylü siparişleri) nasıl olsun? | İkisi birden (köylü panosu + süt kamyonu) |
-| 97 | Hasat nasıl yapılsın (orak, biçerdöver)? | (soruldu) |
+| 97 | Hasat nasıl yapılsın (orak, biçerdöver)? | Orakla kaydır, sonra makine |
+| 98 | Üretim binaları (peynirhane, yem karma) bekleme sırası olsun mu? | (soruldu) |
