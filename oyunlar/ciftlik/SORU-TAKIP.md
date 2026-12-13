@@ -64,4 +64,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 59 | Yem nasıl verilsin? | İkisi birden (elle→otomatik + rasyon ayarı) |
 | 60 | Çiftlik temizliği (gübre, ahır) nasıl olsun? | Temizlik + gübre değerli (tarla, satış, biyogaz) |
 | 61 | Traktör ve araçlar oyunda olsun mu? | İkisi de (sürülebilir + otomatik) |
-| 62 | Köyde para dışı yardımlaşma (imece) olsun mu? | (soruldu) |
+| 62 | Köyde para dışı yardımlaşma (imece) olsun mu? | Hayır, her şey parayla (işçi tutulur) |
+| 63 | Kredi / borç alma oyunda olsun mu? | (soruldu) |
