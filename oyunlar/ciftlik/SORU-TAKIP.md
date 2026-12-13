@@ -82,4 +82,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 77 | Köyde nasıl gezilsin (yürüyerek, araçla, harita)? | Yürü veya sür, sonra hızlı yolculuk |
 | 78 | Oyunda gizli şeyler / sürprizler olsun mu? | Evet, dedenin sırları |
 | 79 | Hayvanlara isim verilsin mi, nasıl? | Otomatik isim (sonra değiştirilebilir) |
-| 80 | Oyun içi takvim ve özel günler (bayram, Kurban) nasıl olsun? | (soruldu) |
+| 80 | Oyun içi takvim ve özel günler (bayram, Kurban) nasıl olsun? | Bayram havası da olsun (kesim yok) |
+| 81 | Oyuncu hata yapınca geri alma / ipucu olsun mu? | (soruldu) |
