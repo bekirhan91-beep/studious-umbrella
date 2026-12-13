@@ -90,4 +90,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 85 | Kışlık yem stoku (silaj, saman deposu) önemli olsun mu? | Evet, kışa hazırlık |
 | 86 | Koyunları meraya otlatmaya götürmek olsun mu? | Evet, Paşa ile otlatma |
 | 87 | Yün ne işe yarasın (satış, halı-kilim dokuma)? | Satış + dokuma tezgâhı (kilim, çorap) |
-| 88 | Tavuklarda kuluçka (civciv çıkarma) nasıl olsun? | (soruldu) |
+| 88 | Tavuklarda kuluçka (civciv çıkarma) nasıl olsun? | Gurk tavuk + kuluçka makinesi |
+| 89 | Tavuklar serbest mi gezsin, kümeste mi kalsın? | (soruldu) |
