@@ -84,3 +84,25 @@ Aşama aşama, en ucuzdan başlayarak:
 | 13.12.2026 | Para balık alıp satarak kazanılır, oyuna başlangıç bakiyesiyle başlanır. Fiyatlar gerçek dükkân fiyatlarıyla orantılı. |
 | 13.12.2026 | Önce akvaryum; çiftlik fikri sonraya (ikinci oyun). |
 | 13.12.2026 | Canlı bitki çeşitleri ve aydınlatma seçenekleri gerçekçi olacak. Oyunun hissi: **gerçekçi**. |
+
+## 9. Nerede kaldık (13.12.2026, 19:08) — proje beklemede
+Bekir akvaryumu beklemeye aldı, önce çiftlik oyunu yapılacak. Kaldığımız yer:
+
+**Hazır olanlar**
+- `veri.js` kütüphanesi: 20 balık (olgunluk günü, ömür, gebelik, yavru sayısı, uyum bayrakları), 11 bitki (ışık, CO₂, zorluk, büyüme hızı), 6 yem, 4 CO₂ sistemi, 3 ışık (watt), 4 dekor.
+- Araştırma: `arastirmalar/2026-12-13-akvaryum-oyun-gercekcilik.md`.
+- `index.html` hâlâ ilk 2D deneme tankı (eski kurallarla). Yeni kurallar henüz koda girmedi.
+
+**Bekir'in onayladığı ve sıradaki sürüme girecekler**
+1. Zaman: **1 gerçek saat = 1 oyun günü**, her şey gerçek güne göre (en son karar; 15 dakikada büyüme fikrinin yerine geçti). Test için hızlandırma düğmesi önerilecek.
+2. Para dakikada gelmez; **sadece al-sat**. Başlangıç bakiyesi 500. Genç al, büyüt, sat; yavruları sat.
+3. Masraflar: yem, elektrik (ısıtıcı, ışık, filtre), su değişimi, CO₂.
+4. **Cinsiyet ve eşleşme**: her balık erkek/dişi, yetişkin çiftler eşleşir. Canlı doğuranlarda dükkânda cinsiyet seçilir.
+5. Üreme gerçekçi: canlı doğuranlar doğurur, yumurtlayanlar doğru ortam ister (mağara, düz taş, köpük yuva, yosun). Büyükler yavruyu yer, bitkiler saklar.
+6. Uyum: melek küçük balığı yer, sumatra yüzgeç ısırır, iki erkek beta kavga eder.
+7. Yavrular küçük görünür, zamanla büyür. Balığa dokununca **yaş** görünür, **isim verilebilir**.
+8. Su kalitesi: **fazla yem ve fazla balık suyu bozar** (amonyak → nitrat), su değişimi ve bitkiler düzeltir.
+9. Bitkiler: **küçük dikilir, büyür, çok büyüyünce budanır** (budamadan çelik çıkar), **Monte Carlo zamanla zemini kaplar**, ışık/CO₂/zorluk seviyeleri.
+10. **Gübreler**: sıvı gübre ve kök tableti; fazlası yosun yapar.
+11. Menü: balıklar, yemler, bitkiler, gübreler, ışıklar, CO₂, dekor, tankım.
+12. 3D, basit kontroller (kaydır döndür, iki parmak yakınlaştır, dokun yem at). Teknik öneri: Three.js + Capacitor.

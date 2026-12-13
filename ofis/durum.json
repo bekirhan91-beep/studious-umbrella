@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-13T19:05:00+03:00",
+  "guncellendi": "2026-12-13T19:08:00+03:00",
   "ajanlar": [
     {
       "id": "hafiza",
@@ -29,9 +29,9 @@
       "id": "oyun-gelistirici",
       "ad": "Oyun geliştirici",
       "gorev": "Oyun tasarlar ve yazar (ilk proje: akvaryum)",
-      "durum": "calisiyor",
-      "son_calisma": "2026-12-13T19:05:00+03:00",
-      "ozet": "Akvaryum başlangıç sistemi ve deneme tankı hazır; Bekir'in kararları bekleniyor."
+      "durum": "beklemede",
+      "son_calisma": "2026-12-13T19:08:00+03:00",
+      "ozet": "Akvaryum beklemede (kütüphane + kurallar hazır, kod sırada). Sıradaki: çiftlik oyunu."
     }
   ]
 }
