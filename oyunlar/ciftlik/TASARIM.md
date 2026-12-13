@@ -122,6 +122,9 @@ Mimari notu: kayıt ve hayvan verisi (genler, soy kütüğü) baştan sunucuya t
 - **Online olunca tekrar sor (Bekir, 13 Ara):** komşu çiftlikler, oyuncular arası ticaret sistemi, rekabet (şenlik yarışmaları). Şimdilik ertelendi.
 
 ## 4. Fikir havuzu
+- **Geri getiren bildirimler (13 Ara, koordinatörden):** "İneğin doğum yaptı, yavruya bak", "Kuzular meraya çıkmak istiyor" gibi her gün oyuna çağıran, soy sistemine bağlı bildirimler. Oyuncu ayarlar (bildirim kararı), Paşa/dede ağzından sıcak dil.
+- **Sonraki eklentiler (Bekir, 13 Ara):** at, ördek, kaz (keçi, arı, manda ile birlikte güncellemelerle teker teker). İlk sürüm küçük: tavuk, inek, koyun + Paşa.
+- **Soylu atlar (Bekir: "Soylu atlar kanka mesela ahalteke"):** gerçek ırklar (Ahalteke, Arap atı, Rahvan); her ırkın hız, dayanıklılık, yürüyüş, renk özellikleri; çaprazlama ile nadir "efsane tay" hedefi; soy kütüğü ve DNA sistemine bağlı.
 - [ ] Mevsimler (kışın ahır, yazın mera)
 - [ ] Hava durumu (yağmur, kar)
 - [ ] Hayvan pazarı: fiyatlar günden güne değişir
