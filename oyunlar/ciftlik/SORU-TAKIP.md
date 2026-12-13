@@ -84,4 +84,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 79 | Hayvanlara isim verilsin mi, nasıl? | Otomatik isim (sonra değiştirilebilir) |
 | 80 | Oyun içi takvim ve özel günler (bayram, Kurban) nasıl olsun? | Bayram havası da olsun (kesim yok) |
 | 81 | Oyuncu hata yapınca geri alma / ipucu olsun mu? | Paşa ve dede uyarsın |
-| 82 | Koyun ırkları ve inek ırkları kaç çeşit olsun? | (soruldu) |
+| 82 | Koyun ırkları ve inek ırkları kaç çeşit olsun? | Yerli + yabancı ırklar |
+| 83 | Melezleme (iki ırkı çiftleştirme) olsun mu? | (soruldu) |
