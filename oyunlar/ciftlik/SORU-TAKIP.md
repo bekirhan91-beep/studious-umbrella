@@ -57,4 +57,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 52 | Hayvanların duyguları ve kişiliği nasıl görünsün? | Beden dili + küçük ikon |
 | 53 | Hayvanlarla nasıl etkileşilsin (sevme, fırçalama, oyun)? | Zengin dokunmatik |
 | 54 | Oyunun ilk 30 dakikası (eğitim) nasıl olsun? | Dedenin mektubu + Paşa |
-| 55 | Oyun internetsiz oynanabilsin mi? | (soruldu) |
+| 55 | Oyun internetsiz oynanabilsin mi? | Hayır, hep internet |
+| 56 | Hesap / giriş nasıl olsun? | (soruldu) |

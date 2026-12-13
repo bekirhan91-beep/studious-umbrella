@@ -157,3 +157,4 @@ Akvaryum TASARIM.md 6. bölümle aynı: link → Android APK → Google Play kap
 | 13.12.2026 | Arayüz tarzı: sıcak köy tarzı (ahşap, kumaş, el yazısı dokunuşlar). |
 | 13.12.2026 | Kodlama durduruldu: önce bol konuşma, tasarım olgunlaşınca oyuna dökülecek. 110 geliştirmelik ilerleme listesi (süt zinciri, mandıra, biyogaz...) hazırlandı. Hedef: çok detaylı, arayüzü mükemmel. |
 | 13.12.2026 | Köy haritası: para kazandıkça açılan araziler, kademe kademe büyüyen çiftlik. |
+- 13 Ara: Oyun HEP İNTERNETLE çalışacak (Bekir seçti). Sunucu baştan şart; kayıt sunucuda, hile zor. Not: ilk testler için geliştirici modunda yerel çalışma olabilir.
