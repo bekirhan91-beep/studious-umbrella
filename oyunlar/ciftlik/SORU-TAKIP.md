@@ -26,4 +26,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 21 | Gerçek parayla oyunda ne satılsın? | Sonraya bırakıldı (TASARIM 3d) |
 | 22 | Mevsimler oyunu nasıl etkilesin? | Çok etkilesin (kış stoku, yaz merası, ilkbahar doğumlar) |
 | 23 | Tarla ve ekim ne zaman gelsin? | Orta seviyede açılsın |
-| 24 | Köpek Paşa'nın en önemli işi ne olsun? | (soruldu) |
+| 24 | Köpek Paşa'nın en önemli işi ne olsun? | Hepsi: koruma, sürü toplama, dostluk (maskot) |
+| 25 | Hangi hayvanlar ilk sürümde olsun? | (soruldu) |
