@@ -3,6 +3,15 @@
 Son güncelleme: 13 Aralık 2026. Akvaryum oyunu beklemede; şimdi çiftlik.
 Çalışma şekli: oyunu bir anda yapmıyoruz. Her adımda fikir konuşuyoruz, Bekir seçiyor, sonra o parça yapılıyor.
 
+## 0. Nerede kaldık (her oturumda güncellenir)
+- **Durum (13.12.2026 16:20):** KONUŞMA AŞAMASI. Bekir "projeye dökmeden bol konuşalım, en son oyuna dökeriz" dedi. Kod yazılmıyor.
+- Hazır olanlar: araştırma (`arastirmalar/2026-12-13-ciftlik-hayvancilik-koy-hayati.md`), 140+ soru (`sorular.html`, cevapları 3b'de, Claude karar verdi),
+  110 geliştirme listesi (`GELISTIRMELER.md`).
+- Bekir'in son istekleri: çok detaylı, gelişmiş, **arayüzü mükemmel** bir oyun; sevilmesi paradan önemli; ileride destek ajanları bağlanacak.
+- Sıradaki konuşma konuları: (1) arayüz ve ekranlar, (2) ilerleme zinciri ve kademeler, (3) hayvanların karakteri ve animasyonları, (4) köy haritası ve köylüler.
+- Kredi biterse: bu bölümü oku, Bekir'e son sorduğun soruyu hatırlat ve oradan devam et.
+- Not: 3D deneme kodu için Three.js 0.170 seçildi (henüz kod yok).
+
 ## 1. Ana fikir
 Bir köyde küçük bir avludan başlayıp para kazandıkça yeni araziler açarak çiftliği büyütmek. Hayvanlar: inek, koyun, köpek, tavuk.
 **En önemli hedef: çok sevilen bir oyun.** Para kazandırmak ikinci planda. Bu yüzden hayvanların animasyonları, tepkileri ve oyuncuyla bağı (sevme, isim, kişilik, yavru anları) öncelikli.
@@ -97,4 +106,5 @@ Akvaryum TASARIM.md 6. bölümle aynı: link → Android APK → Google Play kap
 | 13.12.2026 | Akvaryumdaki tüm temel kararlar çiftlik için de geçerli. Ürün satışı, çoban köpeği, yem satın alma (tarla sonra), gerçek TL fiyatları. |
 | 13.12.2026 | Hedef para değil, **çok sevilen bir oyun**. Animasyon ve etkileşimler buna göre. |
 | 13.12.2026 | Detaylı oyun olacak, basit değil. Bekir tüm kararları Claude'a bıraktı (3b). İleride destek ajanları bağlanacak (3c). |
+| 13.12.2026 | Kodlama durduruldu: önce bol konuşma, tasarım olgunlaşınca oyuna dökülecek. 110 geliştirmelik ilerleme listesi (süt zinciri, mandıra, biyogaz...) hazırlandı. Hedef: çok detaylı, arayüzü mükemmel. |
 | 13.12.2026 | Köy haritası: para kazandıkça açılan araziler, kademe kademe büyüyen çiftlik. |
