@@ -119,6 +119,7 @@ Bekir: "zaman çok, oyunu kurarken bunları da düşünelim." Seçenekler:
    sezonluk panayır kartı (ücretsiz yol + ücretli süs yolu), canlı damızlık müzayedesi, fotoğraf yarışması. Etkinlik ödülleri kozmetik ve kupa; güç satılmaz.
 Kaçınılacaklar: para karşılığı hızlandırma, gerçek parayla güç satmak.
 Mimari notu: kayıt ve hayvan verisi (genler, soy kütüğü) baştan sunucuya taşınabilir ve hilesiz doğrulanabilir biçimde tasarlanacak; "Görüş bildir" kanalıyla aynı arka uç.
+- **Online olunca tekrar sor (Bekir, 13 Ara):** komşu çiftlikler, oyuncular arası ticaret sistemi, rekabet (şenlik yarışmaları). Şimdilik ertelendi.
 
 ## 4. Fikir havuzu
 - [ ] Mevsimler (kışın ahır, yazın mera)

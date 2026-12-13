@@ -48,4 +48,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 43 | Hayvanlara aksesuar (tasma, çan, kurdele) olsun mu? | Evet, süs + işe yarar |
 | 44 | Başarımlar (rozetler) olsun mu? | Evet, dedenin defterinde |
 | 45 | Süt zinciri (süt toplama, mandıra, biyogaz) hangi seviyelerde açılsın? | Yavaş: 20 / 45 / 70. seviye |
-| 46 | Köy haritasında komşu çiftlikler (rakip/dost) olsun mu? | (soruldu) |
+| 46 | Köy haritasında komşu çiftlikler (rakip/dost) olsun mu? | Ertelendi: online olunca tekrar sor (ticaret, rekabet) |
+| 47 | Tarlada neler ekilsin (yem bitkileri mi, sebze-meyve de mi)? | (soruldu) |
