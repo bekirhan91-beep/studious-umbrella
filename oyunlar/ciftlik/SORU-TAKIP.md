@@ -32,4 +32,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 27 | Görevler nasıl olsun? | Hikâye + günlük siparişler |
 | 28 | Müzik nasıl olsun? | Evrensel + Türk dokunuşu (bağlama, kaval ezgileri) |
 | 29 | Oyun hangi dillerle çıksın? | Türkçe + İngilizce, sonra fazlası |
-| 30 | Başlangıç parası ve hayvanları nasıl olsun? | (soruldu) |
+| 30 | Başlangıç parası ve hayvanları nasıl olsun? | 250 bin TL, 4 tavuk, Paşa |
+| 31 | İşlenmiş ürünler (peynir, tereyağı) ne zaman gelsin? | (soruldu) |
