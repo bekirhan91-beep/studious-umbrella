@@ -23,7 +23,8 @@ Son güncelleme: 13 Aralık 2026. Akvaryum oyunu beklemede; şimdi çiftlik.
   Kahveci Osman (dedikodu = fiyat ve tilki ipuçları), Çoban Ali, Mehmet Usta (marangoz), rakip Kadir Ağa (panayır rakibi, sonunda geçilir).
   **Köylülerle ilişki puanı var** (yardım ettikçe indirim ve özel görev).
 - Başka yapay zekâlara sormak için tek parça özet: `PLAN-OZETI.md`.
-- Plan Gemini ve ChatGPT'ye soruldu, özet `DIS-GORUSLER.md`. Bekir'e soruldu: gerçek süreler mi, oyun için kısaltılmış süreler mi?
+- Plan Gemini ve ChatGPT'ye soruldu, özet `DIS-GORUSLER.md`. **Süreler kararı (16:34): kısaltılmış oyun süreleri.** Gerçek sıralama korunur (inek > koyun > köpek > tavuk), bekleme kısalır.
+  Taslak (gerçek zaman): inek gebeliği 4 gün, koyun 2,5 gün, köpek 1 gün, tavuk kuluçkası 3 saat; buzağı yetişkinliği 6 gün, kuzu 3 gün, civciv 1 gün; süt dönemi 5 gün + 1 gün kuru. Takvim yine 1 saat = 1 gün, mevsimler gerçek takvimde.
 - Sıradaki: ilerleme zinciri ve kademeler, köy haritası.
 - (eski) hayvanların karakteri ve animasyonları. Sonra ilerleme zinciri, köy haritası.
 - Eski liste: (1) arayüz ekranları (ana ekran, hayvan kartı, pazar), (2) ilerleme zinciri ve kademeler, (3) hayvanların karakteri ve animasyonları, (4) köy haritası ve köylüler.
@@ -124,6 +125,7 @@ Akvaryum TASARIM.md 6. bölümle aynı: link → Android APK → Google Play kap
 | 13.12.2026 | Akvaryumdaki tüm temel kararlar çiftlik için de geçerli. Ürün satışı, çoban köpeği, yem satın alma (tarla sonra), gerçek TL fiyatları. |
 | 13.12.2026 | Hedef para değil, **çok sevilen bir oyun**. Animasyon ve etkileşimler buna göre. |
 | 13.12.2026 | Detaylı oyun olacak, basit değil. Bekir tüm kararları Claude'a bıraktı (3b). İleride destek ajanları bağlanacak (3c). |
+| 13.12.2026 | Hayvan süreleri gerçek değil, kısaltılmış oyun süreleri (sıralama gerçekçi). |
 | 13.12.2026 | 8 köylü karakter ve köylülerle ilişki puanı. |
 | 13.12.2026 | Ses ve hareket planı; köylüler Türkçe konuşacak, sonra görev verecek. |
 | 13.12.2026 | Hayvan huyları, tanıma, sürprizler, arkadaşlık; satılanın arkadaşı üzgün durur (deneme). |
