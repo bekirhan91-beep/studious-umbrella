@@ -1,8 +1,37 @@
 {
-  "guncellendi": "2026-12-13T18:30:00+03:00",
+  "guncellendi": "2026-12-13T19:05:00+03:00",
   "ajanlar": [
-    {"id": "hafiza", "ad": "Hafıza", "gorev": "Gmail, Drive ve Takvim'den seni tanır", "durum": "hazir", "son_calisma": "2026-12-13T18:20:00+03:00", "ozet": "İlk profil çıkarıldı, CLAUDE.md ile birleştirildi."},
-    {"id": "sabah-brifingi", "ad": "Sabah brifingi", "gorev": "Her sabah 08:00 mail, takvim ve kripto özeti", "durum": "onay-bekliyor", "son_calisma": null, "ozet": "Zamanlama için Bekir'in onayı bekleniyor."},
-    {"id": "arastirma", "ad": "Araştırma", "gorev": "Konu araştırır, arşive yazar", "durum": "hazir", "son_calisma": null, "ozet": "Henüz araştırma yok."}
+    {
+      "id": "hafiza",
+      "ad": "Hafıza",
+      "gorev": "Gmail, Drive ve Takvim'den seni tanır",
+      "durum": "hazir",
+      "son_calisma": "2026-12-13T18:20:00+03:00",
+      "ozet": "İlk profil çıkarıldı, CLAUDE.md ile birleştirildi."
+    },
+    {
+      "id": "sabah-brifingi",
+      "ad": "Sabah brifingi",
+      "gorev": "Her sabah 08:00 mail, takvim ve kripto özeti",
+      "durum": "onay-bekliyor",
+      "son_calisma": null,
+      "ozet": "Zamanlama için Bekir'in onayı bekleniyor."
+    },
+    {
+      "id": "arastirma",
+      "ad": "Araştırma",
+      "gorev": "Konu araştırır, arşive yazar",
+      "durum": "hazir",
+      "son_calisma": null,
+      "ozet": "Henüz araştırma yok."
+    },
+    {
+      "id": "oyun-gelistirici",
+      "ad": "Oyun geliştirici",
+      "gorev": "Oyun tasarlar ve yazar (ilk proje: akvaryum)",
+      "durum": "calisiyor",
+      "son_calisma": "2026-12-13T19:05:00+03:00",
+      "ozet": "Akvaryum başlangıç sistemi ve deneme tankı hazır; Bekir'in kararları bekleniyor."
+    }
   ]
 }

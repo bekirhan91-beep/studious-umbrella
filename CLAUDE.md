@@ -15,6 +15,7 @@ Bu depo Bekir'in bulutta çalışan kişisel ajanlarının evi.
 | Hafıza | `ajanlar/hafiza.md` | Gmail, Drive ve Takvim'den profili günceller |
 | Sabah brifingi | `ajanlar/sabah-brifingi.md` | Her sabah mail, takvim ve kripto özeti |
 | Araştırma | `ajanlar/arastirma.md` | Verilen konuyu araştırır, arşive yazar |
+| Oyun geliştirici | `ajanlar/oyun-gelistirici.md` | Oyun tasarlar ve yazar (`oyunlar/`) |
 
 ## Dil ve ton
 Türkçe, samimi, kısa. Önce sonuç, sonra detay.
