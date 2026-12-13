@@ -7,4 +7,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 2 | Köy hangi bölgeden esinlensin? | Oyuncu bölge seçsin (başta Afyon, sonra yeni bölgeler açılır) |
 | 3 | Oyunun hikâyesi nasıl başlasın? | (soruldu) |
 | 4 | Oyun kapalıyken çiftlikte zaman aksın mı? | Tam gerçekçi aksın (girmezsen acıkır, hastalanır, verim düşer) |
-| 5 | Kamera ve oyuncu karakteri nasıl olsun? | (soruldu) |
+| 5 | Kamera ve oyuncu karakteri nasıl olsun? | İkisi arasında geçiş (kuş bakışı + karakterle yürüme) |
+| 6 | Grafik tarzı nasıl olsun? | (soruldu) |
