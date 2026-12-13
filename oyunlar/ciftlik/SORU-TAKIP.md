@@ -6,4 +6,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 1 | Hedef oyuncu kim? | Ailece herkes |
 | 2 | Köy hangi bölgeden esinlensin? | Oyuncu bölge seçsin (başta Afyon, sonra yeni bölgeler açılır) |
 | 3 | Oyunun hikâyesi nasıl başlasın? | (soruldu) |
-| 4 | Oyun kapalıyken çiftlikte zaman aksın mı? | (soruldu) |
+| 4 | Oyun kapalıyken çiftlikte zaman aksın mı? | Tam gerçekçi aksın (girmezsen acıkır, hastalanır, verim düşer) |
+| 5 | Kamera ve oyuncu karakteri nasıl olsun? | (soruldu) |
