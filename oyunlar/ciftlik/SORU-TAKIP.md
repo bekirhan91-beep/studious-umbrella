@@ -46,4 +46,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 41 | Diğer hayvanlar (keçi, at, arı, manda, kaz) ne zaman gelsin? | Güncellemelerle teker teker |
 | 42 | Oyunun hikâyesi nasıl başlasın? (tekrar) | Dededen kalan çiftlik (defter + ipuçları) |
 | 43 | Hayvanlara aksesuar (tasma, çan, kurdele) olsun mu? | Evet, süs + işe yarar |
-| 44 | Başarımlar (rozetler) olsun mu? | (soruldu) |
+| 44 | Başarımlar (rozetler) olsun mu? | Evet, dedenin defterinde |
+| 45 | Süt zinciri (süt toplama, mandıra, biyogaz) hangi seviyelerde açılsın? | (soruldu) |
