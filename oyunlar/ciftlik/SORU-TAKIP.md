@@ -59,4 +59,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 54 | Oyunun ilk 30 dakikası (eğitim) nasıl olsun? | Dedenin mektubu + Paşa |
 | 55 | Oyun internetsiz oynanabilsin mi? | Hayır, hep internet |
 | 56 | Hesap / giriş nasıl olsun? | Misafir başla, sonra Google/Apple'a bağla |
-| 57 | Birden fazla çiftlik (kayıt yuvası) olsun mu? | (soruldu) |
+| 57 | Birden fazla çiftlik (kayıt yuvası) olsun mu? | Tek çiftlik |
+| 58 | Veteriner nasıl çalışsın? | (soruldu) |
