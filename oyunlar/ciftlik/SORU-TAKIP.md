@@ -15,4 +15,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 10 | Yeni araziler nasıl açılsın? | Seviye + para |
 | 11 | Binalar nasıl yerleştirilsin? | Serbest yerleştirme |
 | 12 | İnek sağımı nasıl olsun? | Önce elle (mini oyun), sonra makine |
-| 13 | Hayvanlar et için kasaba satılabilsin mi? | (soruldu) |
+| 13 | Hayvanlar et için kasaba satılabilsin mi? | Sadece canlı satış |
+| 14 | Kırkım (koyun yünü kırpma) nasıl olsun? | (soruldu) |
