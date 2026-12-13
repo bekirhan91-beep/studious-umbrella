@@ -60,4 +60,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 55 | Oyun internetsiz oynanabilsin mi? | Hayır, hep internet |
 | 56 | Hesap / giriş nasıl olsun? | Misafir başla, sonra Google/Apple'a bağla |
 | 57 | Birden fazla çiftlik (kayıt yuvası) olsun mu? | Tek çiftlik |
-| 58 | Veteriner nasıl çalışsın? | (soruldu) |
+| 58 | Veteriner nasıl çalışsın? | İkisi birden (basit işler oyuncu, teşhis veteriner) |
+| 59 | Yem nasıl verilsin? | (soruldu) |
