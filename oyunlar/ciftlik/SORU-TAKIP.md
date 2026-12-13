@@ -29,4 +29,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 24 | Köpek Paşa'nın en önemli işi ne olsun? | Hepsi: koruma, sürü toplama, dostluk (maskot) |
 | 25 | Hangi hayvanlar ilk sürümde olsun? | Tavuk, inek, koyun, Paşa |
 | 26 | Köylülerle konuşma nasıl olsun? | Seçmeli diyalog |
-| 27 | Görevler nasıl olsun? | (soruldu) |
+| 27 | Görevler nasıl olsun? | Hikâye + günlük siparişler |
+| 28 | Müzik nasıl olsun? | (soruldu) |
