@@ -12,9 +12,9 @@ Son güncelleme: 13 Aralık 2026. Bu belge oyunun ortak defteri. Her konuşmadan
 "Gerçekçi bir akvaryumu sıfırdan kurup büyütme." Balıkların ihtiyaçları gerçek hayattaki gibi: doğru sıcaklık, temiz su, doğru beslenme, uyumlu türler.
 
 ## 3. Karar bekleyen sorular (Bekir'e)
-1. **Görünüm:** 2D (şimdiki gibi, yandan cam görünüm) mı, 3D (tankın etrafında dönebilme) mi?
+1. ~~Görünüm~~ → 3D, kontroller basit (cevaplandı)
 2. ~~Oyunun hissi~~ → gerçekçi (cevaplandı)
-3. **Para modeli:** tek seferlik ücretli mi, ücretsiz + reklam mı, ücretsiz + oyun içi satın alma mı?
+3. Oyun içi ekonomi → balık alıp satarak para kazanılır, başlangıç bakiyesi var (cevaplandı). Mağazada gerçek parayla satış modeli hâlâ açık.
 4. **Hedef oyuncu:** çocuklar mı, akvaryum meraklısı yetişkinler mi, herkes mi?
 5. **İlk sürümde mutlaka olsun dediğin 3 şey** ne?
 
@@ -33,6 +33,11 @@ Son güncelleme: 13 Aralık 2026. Bu belge oyunun ortak defteri. Her konuşmadan
 - [x] Aydınlatma çeşitleri (bitki büyümesini etkiler)
 - [ ] Rahatlatıcı müzik ve su sesi
 - [ ] Arkadaşların tankını ziyaret etme
+- [ ] **İkinci oyun fikri: çiftlik** (inek, koyun, köpek, tavuk). Akvaryumdan sonra, aynı al-sat ve üreme altyapısıyla.
+
+## 4b. Tür kütüphanesi
+`veri.js` dosyasında: 20 tatlı su balığı, 11 canlı bitki, 3 aydınlatma, 4 dekor. Her türün fiyatı, boyu, sevdiği sıcaklık ve pH, üreme şekli, huyu ve notu var.
+Fiyat oranları tipik dükkân fiyatlarına göre (neon 15, lepistes 20, melek 100, diskus 450 oyun parası). Başlangıç bakiyesi 500.
 
 ## 5. Teknik yol (öneri)
 **Öneri:** oyunu web teknolojisiyle (HTML/JavaScript) yazmaya devam etmek, mağazalar için **Capacitor** ile telefon uygulamasına paketlemek.
@@ -75,4 +80,7 @@ Aşama aşama, en ucuzdan başlayarak:
 | 13.12.2026 | Oyun adım adım, fikir alışverişiyle yazılacak. |
 | 13.12.2026 | Oyunda tatlı su ve tuzlu su akvaryumu olacak. **Önce tatlı su** ile başlanacak. |
 | 13.12.2026 | Hedef: mümkün olan tüm balık türlerini eklemek. Canlı doğuranlar (lepistes vb.) ve yumurtlayanlar ayrı üreme davranışıyla. |
+| 13.12.2026 | 3D olacak, kontroller basit. |
+| 13.12.2026 | Para balık alıp satarak kazanılır, oyuna başlangıç bakiyesiyle başlanır. Fiyatlar gerçek dükkân fiyatlarıyla orantılı. |
+| 13.12.2026 | Önce akvaryum; çiftlik fikri sonraya (ikinci oyun). |
 | 13.12.2026 | Canlı bitki çeşitleri ve aydınlatma seçenekleri gerçekçi olacak. Oyunun hissi: **gerçekçi**. |
