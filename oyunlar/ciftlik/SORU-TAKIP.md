@@ -4,4 +4,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | # | Soru | Cevap |
 |---|---|---|
 | 1 | Hedef oyuncu kim? | Ailece herkes |
-| 2 | Köy hangi bölgeden esinlensin? | (soruldu) |
+| 2 | Köy hangi bölgeden esinlensin? | Oyuncu bölge seçsin (başta Afyon, sonra yeni bölgeler açılır) |
+| 3 | Oyunun hikâyesi nasıl başlasın? | (soruldu) |
