@@ -31,4 +31,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 26 | Köylülerle konuşma nasıl olsun? | Seçmeli diyalog |
 | 27 | Görevler nasıl olsun? | Hikâye + günlük siparişler |
 | 28 | Müzik nasıl olsun? | Evrensel + Türk dokunuşu (bağlama, kaval ezgileri) |
-| 29 | Oyun hangi dillerle çıksın? | (soruldu) |
+| 29 | Oyun hangi dillerle çıksın? | Türkçe + İngilizce, sonra fazlası |
+| 30 | Başlangıç parası ve hayvanları nasıl olsun? | (soruldu) |
