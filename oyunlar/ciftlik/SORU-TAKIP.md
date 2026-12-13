@@ -16,4 +16,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 11 | Binalar nasıl yerleştirilsin? | Serbest yerleştirme |
 | 12 | İnek sağımı nasıl olsun? | Önce elle (mini oyun), sonra makine |
 | 13 | Hayvanlar et için kasaba satılabilsin mi? | Sadece canlı satış |
-| 14 | Kırkım (koyun yünü kırpma) nasıl olsun? | (soruldu) |
+| 14 | Kırkım (koyun yünü kırpma) nasıl olsun? | Kırkım günü şenliği (imece) |
+| 15 | Tilki tavuklara ne yapabilsin? | (soruldu) |
