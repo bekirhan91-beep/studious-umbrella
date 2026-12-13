@@ -66,4 +66,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 61 | Traktör ve araçlar oyunda olsun mu? | İkisi de (sürülebilir + otomatik) |
 | 62 | Köyde para dışı yardımlaşma (imece) olsun mu? | Hayır, her şey parayla (işçi tutulur) |
 | 63 | Kredi / borç alma oyunda olsun mu? | Banka altyapısı olsun, şimdilik kredi vermesin |
-| 64 | Oyun saati ve uyku: karakter uyusun mu? | (soruldu) |
+| 64 | Oyun saati ve uyku: karakter uyusun mu? | Hayır, enerji yok |
+| 65 | Hayvan sayısına sınır olsun mu (ahır kapasitesi)? | (soruldu) |
