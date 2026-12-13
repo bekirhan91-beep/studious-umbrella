@@ -69,4 +69,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 64 | Oyun saati ve uyku: karakter uyusun mu? | Hayır, enerji yok |
 | 65 | Hayvan sayısına sınır olsun mu (ahır kapasitesi)? | Evet, gerçekçi kapasite (kalabalık = stres) |
 | 66 | Paşa'dan başka köpek/kedi olsun mu? | Kedi + ek çoban köpekleri (Paşa lider) |
-| 67 | Kuzu/buzağı biberonla beslensin mi? | (soruldu) |
+| 67 | Kuzu/buzağı biberonla beslensin mi? | Kendiliğinden büyüsün (oyuncu izler) |
+| 68 | Ürün kalitesi (süt, yumurta yıldızları) olsun mu? | (soruldu) |
