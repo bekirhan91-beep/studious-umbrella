@@ -3,24 +3,75 @@
 Son güncelleme: 13 Aralık 2026. Akvaryum oyunu beklemede; şimdi çiftlik.
 Çalışma şekli: oyunu bir anda yapmıyoruz. Her adımda fikir konuşuyoruz, Bekir seçiyor, sonra o parça yapılıyor.
 
-## 1. Ana fikir (taslak)
-Gerçekçi bir çiftliği küçükten kurup büyütmek. Hayvanlar: inek, koyun, köpek, tavuk.
+## 1. Ana fikir
+Bir köyde küçük bir avludan başlayıp para kazandıkça yeni araziler açarak çiftliği büyütmek. Hayvanlar: inek, koyun, köpek, tavuk.
+**En önemli hedef: çok sevilen bir oyun.** Para kazandırmak ikinci planda. Bu yüzden hayvanların animasyonları, tepkileri ve oyuncuyla bağı (sevme, isim, kişilik, yavru anları) öncelikli.
 
-## 2. Akvaryumdan gelen kararlar (teyit bekliyor)
-- [ ] 3D, kontroller basit
-- [ ] Hissi gerçekçi
-- [ ] Para hayvan alıp satarak kazanılır, başlangıç bakiyesiyle başlanır, fiyatlar gerçek pazar fiyatlarıyla orantılı
-- [ ] Oyunda 1 saat = 1 gün
-- [ ] Yavrular doğar ve büyür; dişi/erkek var, eşleşince yavru olur
-- [ ] Hayvanlara isim verilir
-- [ ] Önce telefonda link ile test, sonra Google Play ve App Store
+## 1b. Köy haritası ve büyüme
+- Oyun bir köy haritasında geçer. Haritada kilitli araziler var; para kazandıkça satın alınıp açılır.
+- Çiftlik kademe kademe büyür (örnek taslak, sorularla netleşecek): avlu ve kümes → küçük ahır ve ağıl → orta çiftlik (mera, samanlık) → büyük çiftlik (mandıra, tarla) → köyün en büyük çiftliği.
 
-## 3. Çiftliğe özel sorular
-1. **Ürünler:** süt, yumurta, yün satılsın mı? (hayvan al-sat dışında ikinci gelir yolu)
-2. **Köpeğin işi:** sadece evcil dost mu, yoksa koyunları toplayan / tilkiye karşı koruyan çoban köpeği mi?
-3. **Bakım:** yem, su, ahır temizliği, hastalık ve veteriner ne kadar detaylı olsun?
-4. **Tarla:** hayvan yemi (saman, arpa) kendin mi ekersin, yoksa satın mı alırsın?
-5. **Ekonomi para birimi:** TL mi, uydurma oyun parası mı?
+## 2. Akvaryumdan gelen kararlar (13.12.2026'da teyit edildi)
+- [x] 3D, kontroller basit
+- [x] Hissi gerçekçi
+- [x] Para hayvan alıp satarak kazanılır, başlangıç bakiyesiyle başlanır, fiyatlar gerçek pazar fiyatlarıyla orantılı
+- [x] Oyunda 1 saat = 1 gün
+- [x] Yavrular doğar ve büyür; dişi/erkek var, eşleşince yavru olur
+- [x] Hayvanlara isim verilir
+- [x] Önce telefonda link ile test, sonra Google Play ve App Store
+
+## 3. Çiftliğe özel kararlar (13.12.2026)
+- Süt, yumurta, yün de satılır.
+- Köpek çoban köpeği: koyunları toplar, tavukları tilkiye karşı korur.
+- Yem önce satın alınır, tarla sonradan açılır.
+- Para birimi **gerçek TL**, fiyatlar 2026 Türkiye fiyatları (bkz. `arastirmalar/2026-12-13-ciftlik-hayvancilik-koy-hayati.md`).
+- Detaylı tasarım için 140+ soruluk "soru yağmuru" sayfası hazırlandı; cevaplar geldikçe buraya işlenecek.
+
+
+## 3b. Soru yağmurunun cevapları (13.12.2026, Bekir "sen karar ver" dedi; kararları Claude verdi)
+Soru listesi: `sorular.html`. Bekir istediği an herhangi birini değiştirebilir.
+
+**Ruh:** gerçekçi ama sıcak ve rahat; ailece herkes; hayali bir Anadolu köyü (Afyon esintili: Akkaraman koyunu, dağ eteği, göl). Türkçe + ileride İngilizce.
+Hikâye: dededen kalan bakımsız çiftliği canlandırma. Sonsuz oyun, büyük hedefe (Köyün ağası) ulaşınca final anı.
+Hayvanlar ölmez ama ihmal edilirse hastalanır, üzülür, verimi düşer. Zorluk seçimi sonra. İnternetsiz çalışır.
+Oyun kapalıyken zaman akar ama hayvanlar yemlik dolu kaldıkça yer; boş yemlikle sadece üzülür, ölmez.
+**Detaylı oyun:** Bekir basit olmasın dedi; ihtiyaçlar, gerçek süreler ve gerçek fiyatlar korunur, ama arayüz sade.
+
+**Sevgi ve animasyon (en önemli):** okşama/sevme ile kalpler, sevgi puanı verimi artırır (+%30'a kadar), adını çağırınca gelen köpek,
+kişilikler (utangaç, oyuncu, huysuz, obur, tembel, meraklı), boşta çok çeşitli hareket (otlama, kuyruk sallama, kulak oynatma, göz kırpma,
+nefes alma, uyuma), hafif yaramazlıklar, fırçalama, aksesuar (sonra), fotoğraf modu (sonra), hayat hikâyesi defteri, yaşlılara emeklilik, yumuşak veda.
+
+**Görünüm:** eğik kuş bakışı, parmakla kaydır/döndür/yaklaştır; sıcak, hafif masalsı 3D; yatay ve dikey çalışır; gün batımı, gece, yıldızlar, ateş böcekleri.
+İlk gün köpek Paşa anlatır.
+
+**Köy ve araziler:** 3x3 arazi haritası + köy meydanı (pazar, veteriner, kahvehane, cami, çeşme). Başlangıç: avlu (kümes, köpek kulübesi).
+Arazi tipleri: mera, dere kenarı, tepelik, ormanlık; fiyatlar dönüm fiyatlarıyla orantılı. 5 kademe: Avlu, Küçük ahır, Çiftlik, Büyük çiftlik, Köyün ağası.
+Binalar serbest yerleştirilir, yükseltilir. Çit, süs, su yönetimi.
+
+**İnek:** Holstein, Simental, Jersey, Yerli Kara. Sadece doğurduktan sonra süt (laktasyon ~305 gün, kuru dönem 60 gün). Günde 2 sağım.
+Suni tohumlama (veteriner) ya da boğa. Buzağıya ağız sütü. Çan. Ömür gerçekçi. Et yok, sadece canlı satış.
+**Koyun:** Akkaraman, Kıvırcık, Merinos, Sakız. İlkbaharda kırkım, sürü davranışı, mevsimli kuzulama, ikiz şansı, Kurban'da fiyat artışı.
+**Tavuk:** Köy tavuğu, Leghorn, Denizli horozu, Gerze. Elle yumurta toplama, kuluçka 21 gün, horoz sabah öter, gündüz serbest gece kümes,
+tilki gece gelir (kümes kapısı ve köpek korur), kışın yumurta azalır, civcivler anneyi takip eder.
+**Köpek:** Kangal, Akbaş, Karabaş, Border Collie. Top oyunu, çağırınca gelir, tilkiyi kovalar, ihmal edilirse üzgün. Yavruları satılmaz, sadece hediye/sahiplendirme.
+**Sonra:** keçi, at/eşek, arı, manda, kaz/ördek/hindi, kedi.
+
+**Bakım:** açlık, su, temizlik, mutluluk, sağlık, sevgi. Yemlik ve suluk doldurma, gerçek yemler (saman, yonca, silaj, süt yemi, arpa, tavuk yemi, mama).
+Ahır temizliği (gübre birikir, satılır). Hastalıklar sade anlatımla, veteriner ücretli. Soğukta barınak.
+**Üreme:** aynı barınakta dişi-erkek kendiliğinden ya da veteriner; gerçek gebelik süreleri (oyun zamanıyla); doğumda isim koyma; sürekli büyüme;
+renk ve verim kalıtımı; nadir renkler; akraba eşleşmesi engeli.
+
+**Ekonomi:** gerçek TL. Başlangıç: dede mirası 250.000 TL, 4 tavuk + 1 Kangal. Köy ürünü perakende fiyatları (doğrudan satış).
+Pazar her gün açık, fiyatlar günlük ±%5 ve mevsimsel (saman yazın ucuz, kışın pahalı; Kurban öncesi küçükbaş/büyükbaş artar).
+Hayvan değeri: kilo x canlı kg fiyatı x ırk x sağlık x sevgi. Giderler gerçekçi. Kredi yok. Gerçek parayla satış: ileride sadece süs/aksesuar, reklam yok.
+**Takvim:** gerçek takvim (365 gün, 1 saat = 1 gün, yani oyunda 1 yıl ≈ 15 gerçek gün). Oyun 1 Mart'ta (ilkbahar) başlar.
+**Köy hayatı:** konuşulan köylüler, günlük siparişler, başarımlar, panayır, işçi (sonra), seviye = çiftlik kademesi. Bağlama/kaval esintili müzik (sonra).
+**İlk sürüm (v0.1):** avlu, tavuklar, köpek, sevme, yumurta toplama, pazar, arazi açma, inek ve koyun alma, sağım, kırkım, gece-gündüz, kayıt.
+
+## 3c. Gelecek: destek ajanları
+Bekir ileride oyuna ajanlar bağlayacak: oyuncuların talep ve şikâyetlerini toplayıp cevaplayacaklar, hiçbir mesaj cevapsız kalmayacak.
+Bu yüzden oyunda baştan bir **"Görüş bildir"** kapısı var: mesajlar şimdilik telefonda kuyrukta (`geribildirim` listesi: id, tarih, tür, metin, durum) bekliyor.
+Mağaza sürümünde bu kuyruk bir sunucuya gönderilecek, ajanlar oradan okuyup cevabı oyuna geri yazacak (oyunda "Cevaplar" kutusu).
 
 ## 4. Fikir havuzu
 - [ ] Mevsimler (kışın ahır, yazın mera)
@@ -43,3 +94,7 @@ Akvaryum TASARIM.md 6. bölümle aynı: link → Android APK → Google Play kap
 | Tarih | Karar |
 |---|---|
 | 13.12.2026 | Akvaryum beklemeye alındı, çiftlik oyununa başlandı. Hayvanlar: inek, koyun, köpek, tavuk. |
+| 13.12.2026 | Akvaryumdaki tüm temel kararlar çiftlik için de geçerli. Ürün satışı, çoban köpeği, yem satın alma (tarla sonra), gerçek TL fiyatları. |
+| 13.12.2026 | Hedef para değil, **çok sevilen bir oyun**. Animasyon ve etkileşimler buna göre. |
+| 13.12.2026 | Detaylı oyun olacak, basit değil. Bekir tüm kararları Claude'a bıraktı (3b). İleride destek ajanları bağlanacak (3c). |
+| 13.12.2026 | Köy haritası: para kazandıkça açılan araziler, kademe kademe büyüyen çiftlik. |

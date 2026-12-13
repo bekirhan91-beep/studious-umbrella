@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Çiftlik oyunu soru yağmuru</title>
+<meta name="claude:search" content="Bir çiftlik oyunu tasarlamak için konulara göre gruplanmış yüzlerce seçenekli soru. Her soruya dokunarak cevap verilir, öneri işaretli seçenek vardır, ilerleme çubuğu ve cevapları kopyalama düğmesi bulunur. Üstte inek, koyun, tavuk ve köpekli bir köy çiftliği çizimi var. Anket, oyun tasarım soru listesi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141a12);--ink:light-dark(#1d2418,#eef2e8);--mut:light-dark(#5b6652,#a9b59d);--card:light-dark(#f4f7ef,#1d251a);--line:light-dark(#dde5d3,#2f3a2a);--red:#c8372d;--grass:light-dark(#3f7d3a,#7cc06f);--hay:#f2c14e;--sel:light-dark(#c8372d,#e5574c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.05;margin:0}
+.hero{background:#8fd0ef;position:relative;overflow:hidden}
+.hero svg{display:block;width:100%;height:clamp(200px,38vh,340px)}
+.htxt{position:absolute;left:0;right:0;top:0;padding:18px clamp(16px,4vw,40px);max-width:1240px;margin:auto}
+.htxt h1{font-size:clamp(32px,6vw,52px);color:#16300f}
+.htxt p{margin:6px 0 0;color:#16300f;font-weight:700;max-width:34ch}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1240px;margin:auto;padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.prog{flex:1 1 180px;height:12px;background:var(--line);border-radius:6px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--grass);width:0;transition:width .3s}
+#cnt{font-weight:700;white-space:nowrap}
+button{font:inherit;font-weight:700;border:0;border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer;background:var(--red);color:#fff}
+button.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+button:focus-visible,.op:focus-visible,textarea:focus-visible{outline:3px solid var(--hay);outline-offset:2px}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;max-width:1240px;margin:auto;padding:0 16px 10px}
+nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 12px;font-size:14px;font-weight:700}
+nav a.done{background:var(--grass);color:#fff;border-color:transparent}
+main{max-width:1240px;margin:auto;padding:16px}
+.intro{background:var(--hay);color:#2a2005;border-radius:14px;padding:14px 16px;margin-bottom:20px}
+.intro b{display:block}
+section{margin:28px 0}
+section h2{font-size:clamp(24px,4vw,32px);margin-bottom:4px}
+section>p{color:var(--mut);margin:0 0 12px}
+.qs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.q.ok{border-color:var(--grass)}
+.q h3{font-size:16px;margin:0 0 8px;font-weight:700}
+.q h3 span{color:var(--mut);font-weight:600;margin-right:6px}
+.q small{display:block;color:var(--mut);margin:-4px 0 8px;font-size:14px}
+.ops{display:flex;flex-wrap:wrap;gap:6px}
+.op{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:20px;min-height:40px;padding:6px 12px;font-size:15px;font-weight:600;text-align:start}
+.op.r::after{content:" ★";color:#c99300}
+.op.on{background:var(--sel);border-color:var(--sel);color:#fff}
+.op.on.r::after{color:#ffe28a}
+.op.any{border-style:dashed;color:var(--mut)}
+.op.any.on{color:#fff}
+textarea{width:100%;font:16px Nunito,sans-serif;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg);color:var(--ink);min-height:70px}
+.gn{margin-top:12px}
+.gn label{font-weight:700;font-size:14px;color:var(--mut)}
+footer{background:var(--grass);color:#fff;padding:24px 16px}
+footer .in{max-width:1240px;margin:auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+footer p{margin:0;flex:1 1 260px;font-weight:700}
+#msg{font-weight:700}
+#out{width:100%;margin-top:10px;display:none;min-height:160px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.cow-tail{transform-origin:0 0;animation:sw 2.4s ease-in-out infinite}
+.dog-tail{transform-origin:0 6px;animation:wag .35s ease-in-out infinite alternate}
+.peck{transform-origin:6px 14px;animation:pk 1.6s ease-in-out infinite}
+@keyframes sw{50%{transform:rotate(14deg)}}
+@keyframes wag{to{transform:rotate(-35deg)}}
+@keyframes pk{0%,60%,100%{transform:rotate(0)}75%{transform:rotate(38deg)}}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" aria-label="Tepelerin önünde kırmızı ahır, inek, koyunlar, tavuk ve köpek">
+ <circle cx="1060" cy="70" r="38" fill="#ffe27a"/>
+ <path d="M0 210 Q200 140 420 200 T820 180 T1200 190 V340 H0Z" fill="#9bd27a"/>
+ <path d="M0 250 Q300 200 600 245 T1200 235 V340 H0Z" fill="#6fb552"/>
+ <g transform="translate(760 120)">
+  <rect x="0" y="60" width="200" height="120" fill="#c8372d"/>
+  <path d="M-12 64 L100 0 L212 64Z" fill="#9e2a22"/>
+  <rect x="70" y="105" width="60" height="75" fill="#f6efe2"/><path d="M70 105 L130 180 M130 105 L70 180" stroke="#c8372d" stroke-width="6"/>
+  <rect x="84" y="30" width="32" height="26" fill="#f6efe2"/>
+  <rect x="220" y="80" width="34" height="100" rx="17" fill="#cfd8dc"/><rect x="220" y="70" width="34" height="18" rx="9" fill="#90a4ae"/>
+ </g>
+ <g fill="none" stroke="#8a5a2b" stroke-width="5"><path d="M30 272 H700 M30 292 H700"/></g>
+ <g fill="#8a5a2b"><rect x="40" y="262" width="8" height="40"/><rect x="200" y="262" width="8" height="40"/><rect x="360" y="262" width="8" height="40"/><rect x="520" y="262" width="8" height="40"/><rect x="680" y="262" width="8" height="40"/></g>
+ <g transform="translate(470 222)">
+  <path class="cow-tail" d="M118 8 q14 10 8 40" stroke="#222" stroke-width="4" fill="none"/>
+  <rect x="0" y="0" width="120" height="58" rx="22" fill="#fff"/>
+  <path d="M20 4 q20 20 0 40 q-14 -10 -10 -30Z M70 2 q28 6 22 34 q-22 4 -30 -16Z" fill="#222"/>
+  <rect x="12" y="50" width="12" height="38" fill="#fff"/><rect x="34" y="50" width="12" height="38" fill="#fff"/><rect x="80" y="50" width="12" height="38" fill="#fff"/><rect x="100" y="50" width="12" height="38" fill="#fff"/>
+  <ellipse cx="90" cy="64" rx="14" ry="8" fill="#f4a7b9"/>
+  <g transform="translate(-30 -18)"><rect x="0" y="0" width="44" height="46" rx="16" fill="#fff"/><rect x="0" y="26" width="44" height="22" rx="11" fill="#f4a7b9"/><circle cx="12" cy="16" r="4" fill="#222"/><circle cx="32" cy="16" r="4" fill="#222"/><path d="M-6 6 l10 -10 M50 6 l-10 -10" stroke="#e9d8b4" stroke-width="5"/></g>
+ </g>
+ <g fill="#f7f3ea" stroke="#d9d1c0" stroke-width="2">
+  <g transform="translate(110 240)"><circle cx="0" cy="10" r="18"/><circle cx="22" cy="4" r="20"/><circle cx="44" cy="10" r="18"/><circle cx="22" cy="22" r="18"/><rect x="50" y="-4" width="22" height="26" rx="10" fill="#3a3a3a" stroke="none"/><rect x="6" y="30" width="7" height="22" fill="#3a3a3a" stroke="none"/><rect x="34" y="30" width="7" height="22" fill="#3a3a3a" stroke="none"/></g>
+  <g transform="translate(250 252)"><circle cx="0" cy="10" r="15"/><circle cx="18" cy="5" r="17"/><circle cx="36" cy="10" r="15"/><circle cx="18" cy="20" r="15"/><rect x="40" y="-2" width="19" height="22" rx="9" fill="#3a3a3a" stroke="none"/><rect x="6" y="26" width="6" height="18" fill="#3a3a3a" stroke="none"/><rect x="28" y="26" width="6" height="18" fill="#3a3a3a" stroke="none"/></g>
+ </g>
+ <g transform="translate(360 286)"><g class="peck"><ellipse cx="14" cy="14" rx="16" ry="12" fill="#b5651d"/><circle cx="28" cy="2" r="8" fill="#b5651d"/><path d="M26 -8 l4 4 l4 -5 l2 6Z" fill="#d62828"/><path d="M35 2 l7 2 l-7 2Z" fill="#f2c14e"/></g><path d="M10 25 v10 M18 25 v10" stroke="#f2a33a" stroke-width="3"/></g>
+ <g transform="translate(640 280)"><path class="dog-tail" d="M0 6 q-18 -10 -22 -26" stroke="#c98a3d" stroke-width="7" fill="none" stroke-linecap="round"/><rect x="0" y="0" width="56" height="26" rx="12" fill="#e0b170"/><rect x="4" y="20" width="9" height="22" fill="#e0b170"/><rect x="42" y="20" width="9" height="22" fill="#e0b170"/><g transform="translate(44 -18)"><rect x="0" y="0" width="30" height="26" rx="10" fill="#e0b170"/><rect x="16" y="10" width="20" height="14" rx="6" fill="#3b2a1a"/><path d="M2 2 q-6 14 4 18Z" fill="#3b2a1a"/><circle cx="14" cy="9" r="3" fill="#222"/></g></g>
+</svg>
+<div class="htxt"><h1>Çiftlik oyunu soru yağmuru</h1><p>Dokunarak cevapla, ★ olanlar benim önerim. Bilmediklerine "Sen seç" de.</p></div>
+</header>
+
+<div class="bar"><div class="in">
+ <div class="prog" aria-hidden="true"><i id="pg"></i></div><span id="cnt">0 / 0</span>
+ <button class="alt" id="fill" type="button">Boşları ★ ile doldur</button>
+ <button id="copy" type="button">Cevapları kopyala</button>
+</div><nav class="scroll" id="nav"></nav></div>
+
+<main>
+ <div class="intro"><b>Netleşenler (soru sormuyorum):</b> 3D ve basit kontrol, gerçekçi his, gerçek TL fiyatlar, 1 saat = 1 gün, yavru ve eşleşme, isim verme, süt-yumurta-yün satışı, çoban köpeği, yem önce satın alınır, köy haritasında para kazandıkça açılan araziler, en büyük hedef <b style="display:inline">çok sevilen bir oyun</b>.</div>
+ <div id="qs"></div>
+</main>
+
+<footer><div class="in">
+ <p>Bitince "Cevapları kopyala"ya bas, sohbete yapıştır. Yarım bırakabilirsin, cevapların bu telefonda saklanır.</p>
+ <button id="copy2" type="button" style="background:#fff;color:#2b5a27">Cevapları kopyala</button>
+ <span id="msg" role="status"></span>
+ <textarea id="out" readonly aria-label="Kopyalanacak cevaplar"></textarea>
+</div></footer>
+
+<script>
+{
+const G=[
+{id:"his",t:"Oyunun ruhu",d:"Sevilen bir oyun için temel his.",q:[
+["Oyunun genel havası nasıl olsun?",["Çok gerçekçi simülasyon","Gerçekçi ama rahat ve sıcak","Sevimli ve renkli"],1],
+["Hedef oyuncu kim?",["Çocuklar","Gençler ve yetişkinler","Ailece herkes","Hayvancılık meraklıları"],2],
+["Oyun nerede geçsin?",["Hayali bir Anadolu köyü","Afyon gibi gerçek bir bölge","Bölge seçilebilsin (Ege, İç Anadolu, Karadeniz)"],0],
+["Oyunun dili?",["Sadece Türkçe","Türkçe + İngilizce","Birçok dil"],1],
+["Bir hikâye olsun mu?",["Yok, serbest oyun","Dededen kalan bakımsız çiftliği canlandırma","Şehirden köye dönen genç","Sıfırdan kendi çiftliğim"],1],
+["Oyunun bir sonu olsun mu?",["Sonsuz oyun","Büyük hedefe ulaşınca final, sonra devam","Bölüm bölüm"],1],
+["Kaybetmek mümkün olsun mu?",["Evet, iflas ve ölüm var","Hayvanlar ölmez, sadece hastalanır ve üzülür","Hiç kaybetme yok, tamamen rahat"],1],
+["Zorluk seçilebilsin mi?",["Evet: rahat / normal / gerçekçi","Tek zorluk"],0],
+["İnternetsiz oynansın mı?",["Tamamen internetsiz","İnternet şart","İnternetsiz ama bazı özellikler internetli"],2],
+["Bir oturum ne kadar sürsün?",["5-10 dakikalık kısa girişler","Yarım saat ve üstü","İkisine de uygun"],2],
+["Oyun kapalıyken zaman aksın mı?",["Evet, çiftlik yaşamaya devam etsin","Hayır, oyun dursun","Aksın ama hayvanlar kapalıyken acıkmasın"],2],
+["Oyunun adı için yön?",["Türkçe sıcak bir isim (Köyüm, Ahırım gibi)","İngilizce isim","Aklımda bir isim var (nota yaz)"],0]]},
+{id:"sevgi",t:"Hayvanla bağ ve animasyon",d:"Oyunu sevdirecek en önemli kısım.",q:[
+["Hayvanı okşama / sevme olsun mu?",["Evet, parmakla okşayınca kalpler çıksın","Sadece bir düğmeyle sev","Yok"],0],
+["Hayvanların sevgi puanı olsun mu?",["Evet, sevdikçe artar, daha çok süt/yumurta verir","Evet ama sadece görsel","Yok"],0],
+["Hayvan seni tanısın mı?",["Evet, adını çağırınca koşarak gelsin","Sadece yaklaşınca baksın","Gerek yok"],0],
+["Her hayvanın kişiliği olsun mu?",["Evet (utangaç, oyuncu, huysuz, obur, tembel)","Sadece birkaç tip","Hepsi aynı"],0],
+["Boşta dururken neler yapsınlar?",["Çok çeşitli: esneme, kaşınma, kuyruk sallama, birbirini koklama, uyuklama","Birkaç basit hareket","Sadece yürüyüp otlasınlar"],0],
+["Hafif yaramazlıklar olsun mu? (keçi çite tırmanır, köpek topa koşar)",["Evet, gülümseten sürprizler","Az olsun","Hiç olmasın"],0],
+["Hayvanların yüz ifadesi / duygu baloncuğu?",["Gerçekçi beden dili (kulak, kuyruk)","Başlarının üstünde küçük simgeler","İkisi de"],2],
+["Hayvana aksesuar takılsın mı? (çan, kurdele, tasma)",["Evet, çok çeşit","Birkaç tane","Yok"],1],
+["Hayvanların fotoğrafını çekme modu?",["Evet, albüme kaydet ve paylaş","Sadece ekran görüntüsü yeter"],0],
+["Hayvan albümü / anı defteri? (ilk doğum, ilk süt...)",["Evet, her hayvanın hayat hikâyesi","Yok"],0],
+["Hayvana dokununca ne açılsın?",["Bilgi kartı: isim, yaş, açlık, sevgi, sağlık","Sadece isim ve sevgi","Hiçbir şey, sadece sevme"],0],
+["Hayvanlar birbiriyle arkadaşlık kursun mu?",["Evet, en iyi arkadaşlar yan yana gezer","Hayır"],0],
+["Yaşlı hayvan emekli olabilsin mi?",["Evet, çiftlikte huzurla yaşar","Satılır","Hiçbir şey değişmez"],0],
+["Bir hayvan ölürse?",["Yumuşak bir veda anı ve hatıra ağacı","Sessizce kaybolur","Ölüm hiç yok"],0],
+["Dokunmatik geri bildirim? (titreşim, ses)",["Her dokunuşta küçük ses ve titreşim","Sadece ses","Hiçbiri"],0]]},
+{id:"gorunum",t:"Görünüm ve kontrol",d:"3D ve basit kontrol kararı verildi, detaylar.",q:[
+["Kamera nasıl olsun?",["Yukarıdan eğik bakış, parmakla döndür/yaklaştır","Karakterle dolaşma","İkisi arasında geçiş"],2],
+["Oyuncunun görünen bir karakteri olsun mu?",["Evet, ben de çiftlikte yürüyeyim","Hayır, sadece dokunarak yöneteyim"],0],
+["Karakter özelleştirme?",["Kadın/erkek, kıyafet, şapka","Sadece isim","Gerek yok"],0],
+["Grafik tarzı?",["Gerçekçi 3D","Yumuşak, sıcak 3D (biraz masalsı)","Sade, köşeli (low-poly) 3D"],1],
+["Telefon yönü?",["Yatay","Dikey","İkisi de"],0],
+["Ana kontrol?",["Dokun ve seç","Sürükle bırak","Sanal joystick"],0],
+["Ekranda ne kadar bilgi?",["Az ve sade","Çok detay (grafikler, tablolar)","Ayarlanabilir"],0],
+["Gece-gündüz geçişi?",["Evet, gün batımı, yıldızlar, ateş böcekleri","Sade gece-gündüz","Yok"],0],
+["Yakınlaştırınca hayvan detayları (tüy, nefes alma) görünsün mü?",["Evet","Gerek yok"],0],
+["Kontrol öğretimi nasıl olsun?",["Köpeğin anlattığı kısa ilk gün","Yazılı ipuçları","Yok, keşfet"],0]]},
+{id:"koy",t:"Köy haritası ve araziler",d:"Para kazandıkça açılan araziler ve kademeli çiftlik.",q:[
+["Başlangıç arazisi?",["Küçük bir avlu ve kümes","Küçük ahırlı ev","Orta boy çiftlik"],0],
+["Kaç büyüme kademesi olsun?",["3 kademe","5 kademe","7 ve üstü"],1],
+["Kademeler nasıl adlandırılsın?",["Avlu, Ahır, Çiftlik, Büyük çiftlik, Köyün ağası","Sadece seviye numarası","Sen bul"],0],
+["Yeni arazi nasıl açılsın?",["Parayla satın alarak","Seviye atlayınca","İkisi birden (seviye + para)"],2],
+["Arazilerin özellikleri farklı olsun mu?",["Evet: mera, dere kenarı, tepelik, ormanlık","Hepsi aynı"],0],
+["Arazi fiyatları gerçek tarla fiyatlarına benzesin mi?",["Evet, dönüm fiyatlarıyla orantılı","Oyun için ayarlanmış"],0],
+["Köyde başka çiftlikler (komşular) olsun mu?",["Evet, komşu çiftlikler ve sahipleri","Sadece boş araziler"],0],
+["Köy merkezi neleri içersin?",["Hayvan pazarı, veteriner, bakkal, cami, kahvehane","Sadece pazar ve veteriner","Bunlara ek okul, muhtarlık, çeşme"],2],
+["Haritada yol ve araçla gitmek olsun mu?",["Evet, traktörle köy yolunda git","Haritadan dokunup ışınlan"],1],
+["Binaları kendin yerleştir mi?",["Evet, serbestçe","Hazır yerlere","Hiç taşıma yok"],0],
+["İlk binalar?",["Ahır, ağıl, kümes, köpek kulübesi","Bunlara ek samanlık ve depo","Bunlara ek ev ve mandıra"],1],
+["Binalar yükseltilsin mi (daha çok hayvan sığar)?",["Evet","Hayır"],0],
+["Çit yapma?",["Evet, çit yoksa hayvan kaçabilir","Sadece süs"],0],
+["Süsleme (çiçek, ağaç, çeşme, bank)?",["Çok olsun","Biraz","Yok"],0],
+["Su kaynağı?",["Dere, kuyu, çeşme ve suluk yönetimi","Su otomatik"],0],
+["Köyün manzarası?",["Dağ eteği ve göl","Ova ve buğday tarlaları","Orman ve dere"],0]]},
+{id:"inek",t:"İnekler",d:"Gerçek: gebelik ~9 ay, doğurunca süt başlar, Holstein günde 25-35 L.",q:[
+["İlk ırklar?",["Holstein (siyah-beyaz, çok süt)","Simental (süt + et)","Jersey (az ama yağlı süt)","Yerli Kara / Boz ırk","Hepsi"],4],
+["Sağım nasıl?",["Elle sağım mini oyunu","Sağım makinesi","Önce elle, sonra makine alınır"],2],
+["Günde kaç sağım?",["1","2 (sabah-akşam)","3"],1],
+["Süt verimi gerçek rakamlarla mı?",["Evet, gerçek litreler","Sadeleştirilmiş"],0],
+["İnek sadece doğurduktan sonra mı süt versin?",["Evet, gerçekteki gibi","Her inek süt versin"],0],
+["Kuru dönem (doğumdan önce 2 ay süt yok)?",["Olsun","Olmasın"],0],
+["Besi danası büyütüp satma?",["Evet","Hayır, sadece süt"],0],
+["Tohumlama nasıl?",["Veterinerle suni tohumlama","Boğa ile","İkisi de"],2],
+["Buzağıya ağız sütü (ilk süt) verme görevi?",["Olsun, önemli an","Olmasın"],0],
+["Buzağıya biberonla süt verme?",["Evet, çok tatlı bir an","Gerek yok"],0],
+["İnekler çan taksın mı (meradan sesi gelsin)?",["Evet","Hayır"],0],
+["İneklerin ömrü?",["Gerçekçi 15-20 yıl (oyunda ~2-3 hafta)","Sonsuz"],0],
+["Kasaba satış / et?",["Evet, canlı satış ve kasap","Sadece canlı satış","Hiç yok"],1]]},
+{id:"koyun",t:"Koyunlar",d:"Gerçek: gebelik ~5 ay, kuzulama kış sonu, ikiz yaygın.",q:[
+["İlk ırklar?",["Akkaraman (Afyon'da yaygın)","Kıvırcık","Merinos (yün)","Sakız (çok süt)","Hepsi"],4],
+["Kırkım (yün kırpma)?",["İlkbaharda mini oyun","Otomatik","Yok"],0],
+["Koyun sütünden peynir?",["Evet","Hayır"],0],
+["Sürü davranışı?",["Gerçekçi: birlikte hareket, kuzular annesini takip","Tek tek gezsinler"],0],
+["Çoban tutma?",["Evet, maaşlı çoban","Hayır, hepsini ben yaparım","Sonradan açılsın"],2],
+["Kuzulama mevsimli mi?",["Gerçekçi mevsimli","Her zaman olabilir"],0],
+["İkiz / üçüz kuzu?",["Olsun","Olmasın"],0],
+["Koç katımı (sonbaharda koç sürüye)?",["Gerçekçi","Sade, her zaman eşleşsinler"],0],
+["Yayla göçü (yazın sürü yaylaya)?",["Özel yaz etkinliği","Sonra","Yok"],0],
+["Kurban Bayramı'nda fiyat artışı?",["Evet, gerçekteki gibi","Hayır"],0],
+["Annesiz kalan kuzuyu biberonla büyütme?",["Evet","Hayır"],0]]},
+{id:"tavuk",t:"Tavuklar",d:"Gerçek: kuluçka 21 gün, köy tavuğu yılda 100-150, Leghorn 280-300 yumurta.",q:[
+["Irklar?",["Köy tavuğu","Leghorn (bol yumurta)","Denizli horozu","Gerze tavuğu","Hepsi"],4],
+["Yumurta toplama?",["Elle tek tek (her yumurtada küçük sevinç)","Sepetle toplu","Otomatik"],0],
+["Kuluçka?",["Tavuk kuluçkaya yatar","Kuluçka makinesi","İkisi"],2],
+["Horoz sabah ötsün mü?",["Evet, günü başlatsın","Hayır"],0],
+["Tavuklar nerede?",["Bahçede serbest","Kümeste","Gündüz serbest, gece kümes"],2],
+["Tilki / sansar?",["Evet, gece kümes kapısını kapat ya da köpek korusun","Hayır"],0],
+["Yumurta verimi gerçek rakamlarla mı?",["Evet","Sadeleştirilmiş"],0],
+["Kışın yumurta azalsın mı?",["Evet","Hayır"],0],
+["Civcivler annenin peşinden gitsin mi?",["Evet","Hayır"],0],
+["Kaz, ördek, hindi?",["İlk sürümde","Sonra","Hiç"],1],
+["Piliç satışı?",["Evet","Hayır, sadece yumurta"],0]]},
+{id:"kopek",t:"Köpekler",d:"Karar: çoban köpeği, koyun toplar ve tilkiye karşı korur.",q:[
+["Irklar?",["Kangal","Akbaş","Karabaş","Border Collie","Hepsi"],4],
+["Kaç köpek?",["Bir tane, en yakın dost","Birkaç","Sınırsız"],1],
+["Köpek eğitimi (otur, gel, sürüyü topla)?",["Evet, komut öğretme","Hayır"],0],
+["Köpekle oyun (top, çubuk atma)?",["Evet","Hayır"],0],
+["Köpek seni takip etsin mi?",["Evet, her yerde yanında","Sadece çağırınca"],0],
+["Köpek yavrulasın mı?",["Evet, yavrular satılabilir ya da hediye edilebilir","Evet ama satılmaz","Hayır"],1],
+["Kurt saldırısı?",["Nadir ve korkutucu olmayan şekilde","Hayır"],0],
+["Kedi de olsun mu (fare avlar)?",["Evet","Hayır"],0],
+["Köpek ihmal edilirse?",["Üzgün görünür, kuyruğu düşer","Kaçar","Bir şey olmaz"],0],
+["Kulübe ve tasma özelleştirme?",["Evet","Hayır"],0],
+["Köpek çiftlikte bir şey bulup getirsin mi (kayıp civciv, eski para)?",["Evet, sürpriz hediyeler","Hayır"],0]]},
+{id:"diger",t:"Diğer hayvanlar",d:"Sonradan eklenebilecekler.",q:[
+["Keçi?",["İlk sürümde","Sonra","Hiç"],1],
+["At / eşek?",["Evet, binek ve iş için","Sonra","Hiç"],1],
+["Arı kovanı ve bal?",["İlk sürümde","Sonra","Hiç"],1],
+["Manda?",["Evet","Sonra","Hiç"],1],
+["Tavşan, güvercin gibi küçük hayvanlar?",["Evet","Hayır"],1],
+["Yabani hayvanlar süs olarak (leylek, kirpi, kelebek)?",["Evet","Hayır"],0]]},
+{id:"bakim",t:"Bakım ve sağlık",d:"Ne kadar detaylı olsun?",q:[
+["Hangi ihtiyaçlar takip edilsin?",["Açlık, su, temizlik, mutluluk, sağlık","Sadece açlık ve mutluluk"],0],
+["Yemleme?",["Elle yem dökme","Yemlik doldur, kendileri yesin","İkisi"],2],
+["Hangi yemler?",["Saman, yonca, silaj, fabrika yemi, arpa","Tek bir 'yem'"],0],
+["Ahır temizliği?",["Elle kürekle","Sonradan otomatik","İkisi"],2],
+["Gübre?",["Tarlaya serilir ve satılır","Yok"],0],
+["Hastalıklar?",["Gerçek hastalıklar sade anlatımla (şap, meme iltihabı)","Genel 'hasta' durumu","Hiç yok"],0],
+["Veteriner?",["Çağırınca gelir, ücretli","Kendim tedavi ederim","İkisi"],0],
+["Aşı takvimi?",["Evet","Hayır"],0],
+["Kulak küpesi ve kayıt?",["Evet, gerçekçilik için","Hayır"],0],
+["Mutluluk ürünü etkilesin mi?",["Evet, mutlu inek daha çok süt verir","Hayır"],0],
+["Hava ve barınak etkisi (soğukta ahır şart)?",["Evet","Hayır"],0],
+["Hayvanları yıkama, fırçalama?",["Evet, sevgi ve sağlık artar","Hayır"],0]]},
+{id:"ureme",t:"Üreme ve yavrular",d:"1 saat = 1 gün ile inek gebeliği ~12 gerçek gün, koyun ~6 gün, kuluçka 21 saat.",q:[
+["Eşleşme nasıl?",["Aynı yerdelerse kendiliğinden","Ben eşleştiririm","İkisi"],2],
+["Gebelik süreleri?",["Gerçek süreler (oyun zamanıyla)","Kısaltılmış"],0],
+["Doğum anı?",["Özel sahne, izleyebileyim","Sadece bildirim"],0],
+["Yeni doğana isim koyma anı?",["Evet, doğunca isim sorulsun","Sonra isterse"],0],
+["Yavru büyüme aşamaları?",["Bebek, genç, yetişkin","Yavaş yavaş sürekli büyüme"],1],
+["Yavru anneye benzesin mi (renk, desen)?",["Evet, kalıtım","Rastgele"],0],
+["Verim kalıtımı (çok süt veren anneden çok süt veren yavru)?",["Evet","Hayır"],0],
+["Soy ağacı ekranı?",["Evet","Hayır"],0],
+["Nadir renkler (benekli, albino)?",["Evet, değerli","Hayır"],0],
+["Akraba eşleşmesi cezası?",["Evet, gerçekçi","Hayır"],0],
+["Yavrular oyun oynasın mı (koşuşturma, zıplama)?",["Evet","Hayır"],0]]},
+{id:"para",t:"Ekonomi ve pazar",d:"Karar: gerçek TL. Örnek: süt 24,30 TL/L, inek 120-450 bin TL, Kangal yavrusu 15-30 bin TL.",q:[
+["Başlangıç parası?",["Az: sadece birkaç tavuk alınır","Orta: 1 inek ve birkaç hayvan","Bol"],0],
+["Başlangıç hayvanları?",["Hiç, kendim alırım","3 tavuk ve 1 köpek hediye","1 inek, 2 koyun, 3 tavuk, 1 köpek"],1],
+["Hayvan pazarı?",["Haftada bir pazar günü","Her zaman açık","İkisi: mağaza her gün, pazar haftalık"],2],
+["Fiyatlar günden güne değişsin mi?",["Evet, gerçek piyasa gibi","Sabit"],0],
+["Mevsimsel fiyatlar (yazın saman ucuz, kışın pahalı)?",["Evet","Hayır"],0],
+["Pazarlık?",["Evet, mini pazarlık","Hayır"],0],
+["Hayvan değerini ne belirlesin?",["Yaş, kilo, ırk, sağlık, verim, sevgi","Sadece ırk"],0],
+["Süt nereye satılır?",["Süt toplama arabası / kooperatif","Pazarda tezgâh","İkisi"],2],
+["Peynir, yoğurt, tereyağı yapma?",["Evet, mandıra binasıyla","Hayır"],0],
+["Müşteri siparişleri (\"10 yumurta lazım\")?",["Evet","Hayır"],0],
+["Giderler?",["Gerçekçi: yem, veteriner, elektrik, işçi","Sadece yem","Yok"],0],
+["Kredi / borç alma?",["Evet","Hayır"],1],
+["Devlet desteği / hibe (gerçekteki gibi)?",["Evet","Hayır"],0],
+["Gerçek parayla satın alma?",["Hiç yok, tek seferlik ücretli oyun","Ücretsiz + reklamsız sürüm","Ücretsiz + süs ve aksesuar satışı","Reklam izle, küçük ödül al"],2]]},
+{id:"tarla",t:"Tarla, mevsim ve hava",d:"Yem önce satın alınır, tarla sonra açılır.",q:[
+["Tarla hangi kademede açılsın?",["2. kademede","Orta kademede","Son kademelerde"],1],
+["Hangi ürünler?",["Arpa, buğday, yonca, mısır","Bunlara ek sebze bahçesi","Bunlara ek meyve bahçesi"],1],
+["Kışlık stok (saman balyası)?",["Evet, kış öncesi stok şart","Hayır"],0],
+["Mevsimler?",["4 mevsim","Yok"],0],
+["Bir mevsim oyunda ne kadar?",["1 hafta (oyunda 7 gün = 7 saat)","1 ay (30 saat)","Gerçek takvime bağlı"],1],
+["Hava durumu?",["Yağmur, kar, sis, rüzgâr","Güneş ve yağmur","Yok"],0],
+["Karda hayvanlar ahırda kalsın mı?",["Evet","Hayır"],0],
+["Traktör ve aletler?",["İlk sürümde","Sonra","Hiç"],1],
+["Kuraklık, sel gibi zorluklar?",["Nadir ve hafif","Hayır"],0],
+["Gökkuşağı, kar tanesi gibi güzel anlar?",["Evet, bol bol","Gerek yok"],0]]},
+{id:"koyhayati",t:"Köy hayatı ve görevler",d:"",q:[
+["Köylüler?",["Konuşulabilen karakterler (muhtar, bakkal, veteriner, komşu)","Sadece arka planda","Yok"],0],
+["Görevler?",["Günlük küçük görevler","Hikâye görevleri","İkisi"],2],
+["Başarımlar (ilk buzağı, 1000 litre süt)?",["Evet","Hayır"],0],
+["Köy etkinlikleri?",["Panayır, hayvan güzellik yarışması, bayramlar","Sonra","Yok"],0],
+["İşçi tutma?",["Evet","Hayır"],0],
+["Seviye sistemi?",["Evet, seviye atladıkça yeni şeyler açılır","Her şey açık"],0],
+["Arkadaşın çiftliğini ziyaret?",["Evet","Sonra","Hayır"],1],
+["Liderlik tablosu?",["Evet","Hayır"],1],
+["Kültürel detaylar (çay molası, imece, köy düğünü)?",["Evet, bol","Az"],0],
+["Günlük giriş hediyesi?",["Evet, köpek kapıda bir hediyeyle beklesin","Hayır"],0]]},
+{id:"ses",t:"Ses, test ve yayın",d:"",q:[
+["Müzik?",["Bağlama/kaval esintili sakin müzik","Genel rahatlatıcı müzik","Sadece doğa sesleri"],0],
+["Hayvan sesleri?",["Gerçek kayıtlar","Yok"],0],
+["Bildirimler?",["Önemli anlar (doğum, hastalık)","Her şey (acıktılar, yumurta var)","Hiç"],0],
+["İlk denemeyi nerede yapalım?",["Telefonda link","Bilgisayarda","İkisi"],0],
+["Hangi telefonun var?",["Android","iPhone","İkisi"],-1],
+["Akvaryumla ortak altyapı (al-sat, üreme kodu)?",["Evet, ikisi de faydalansın","Ayrı ayrı"],0],
+["İlk denemede ne görelim?",["Avlu, birkaç tavuk ve köpek, sevme ve yumurta toplama","İnek ve sağım","Köy haritası ve arazi açma"],0]]},
+{id:"son",t:"Son sözler",d:"Yazarak cevapla.",q:[
+["İlk sürümde mutlaka olsun dediğin 3 şey?",null],
+["Kesinlikle olmasın dediğin şey?",null],
+["Sevdiğin, örnek aldığın oyunlar?",null],
+["Köyden aklında kalan, oyuna koymak istediğin bir anı ya da detay?",null]]}
+];
+const K="ciftlik-sorular-v1";let A={};try{A=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(A))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let n=0;const all=[];
+G.forEach(g=>g.q.forEach((q,i)=>{n++;all.push({g,i,q,no:n,key:g.id+"-"+i})}));
+const box=document.getElementById("qs");
+box.innerHTML=G.map(g=>`<section id="${g.id}"><h2>${esc(g.t)}</h2>${g.d?`<p>${esc(g.d)}</p>`:""}<div class="qs">${
+ all.filter(x=>x.g===g).map(x=>{const[t,o,r]=x.q;
+  if(!o)return `<div class="q" data-k="${x.key}"><h3><span>${x.no}.</span>${esc(t)}</h3><textarea data-t="${x.key}" aria-label="${esc(t)}"></textarea></div>`;
+  return `<div class="q" data-k="${x.key}"><h3><span>${x.no}.</span>${esc(t)}</h3><div class="ops" role="group" aria-label="${esc(t)}">${
+   o.map((s,j)=>`<button type="button" class="op${j===r?" r":""}" data-k="${x.key}" data-v="${j}">${esc(s)}</button>`).join("")
+  }<button type="button" class="op any" data-k="${x.key}" data-v="s">Sen seç</button></div></div>`}).join("")
+}</div><div class="gn"><label for="n-${g.id}">Bu konuda eklemek istediğin (isteğe bağlı)</label><textarea id="n-${g.id}" data-t="not-${g.id}"></textarea></div></section>`).join("");
+document.getElementById("nav").innerHTML=G.map(g=>`<a href="#${g.id}" data-g="${g.id}">${esc(g.t)}</a>`).join("");
+const answered=x=>x.q[1]?A[x.key]!=null:!!(A[x.key]||"").trim();
+function paint(){
+ document.querySelectorAll(".op").forEach(b=>b.classList.toggle("on",String(A[b.dataset.k])===b.dataset.v));
+ document.querySelectorAll(".q").forEach(d=>d.classList.toggle("ok",answered(all.find(x=>x.key===d.dataset.k))));
+ const c=all.filter(answered).length;
+ document.getElementById("cnt").textContent=c+" / "+all.length;
+ document.getElementById("pg").style.width=(100*c/all.length)+"%";
+ document.querySelectorAll("nav a").forEach(a=>{const xs=all.filter(x=>x.g.id===a.dataset.g);a.classList.toggle("done",xs.every(answered))});
+}
+document.querySelectorAll("textarea[data-t]").forEach(t=>{t.value=A[t.dataset.t]||"";t.addEventListener("input",()=>{A[t.dataset.t]=t.value;save();paint()})});
+box.addEventListener("click",e=>{const b=e.target.closest(".op");if(!b)return;
+ A[b.dataset.k]=String(A[b.dataset.k])===b.dataset.v?null:b.dataset.v;if(A[b.dataset.k]==null)delete A[b.dataset.k];save();paint()});
+document.getElementById("fill").addEventListener("click",()=>{all.forEach(x=>{if(x.q[1]&&A[x.key]==null&&x.q[2]>=0)A[x.key]=String(x.q[2])});save();paint()});
+function text(){
+ const L=["ÇİFTLİK OYUNU CEVAPLARIM"];
+ G.forEach(g=>{L.push("","## "+g.t);all.filter(x=>x.g===g).forEach(x=>{const[t,o]=x.q;let v=A[x.key];
+  if(o)v=v==null?"(boş)":v==="s"?"Sen seç":o[+v];else v=(v||"").trim()||"(boş)";L.push(x.no+". "+t+" → "+v)});
+  const nt=(A["not-"+g.id]||"").trim();if(nt)L.push("Not: "+nt)});
+ return L.join("\n");
+}
+async function copy(){const s=text(),o=document.getElementById("out"),m=document.getElementById("msg");
+ try{await navigator.clipboard.writeText(s);m.textContent="Kopyalandı, sohbete yapıştır.";o.style.display="none"}
+ catch(e){o.value=s;o.style.display="block";o.select();m.textContent="Otomatik kopyalanamadı, aşağıdaki yazıyı seçip kopyala."}
+ document.querySelector("footer").scrollIntoView({behavior:"smooth"})}
+document.getElementById("copy").addEventListener("click",copy);
+document.getElementById("copy2").addEventListener("click",copy);
+paint();
+}
+</script>
+</body>
+</html>
