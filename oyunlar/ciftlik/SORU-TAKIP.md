@@ -87,4 +87,4 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 82 | Koyun ırkları ve inek ırkları kaç çeşit olsun? | Yerli + yabancı ırklar |
 | 83 | Melezleme (iki ırkı çiftleştirme) olsun mu? | Evet, gerçek melezleme |
 | 84 | Akrabalı yetiştirme (aynı soydan eşleşme) zarar versin mi? | Evet, uyarı + zayıf yavru riski |
-| 85 | Suni tohumlama olsun mu? | (soruldu) |
+| 85 | Oyunda arı, bal ve tarla zararlıları (çekirge vs.) olsun mu? | (soruldu) |
