@@ -40,4 +40,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 35 | İşçi ve çoban tutulabilsin mi? | Evet, maaşlı ve karakterli |
 | 36 | Yaşlanan hayvanlara ne olsun? | Emeklilik ya da satış (oyuncu seçer) |
 | 37 | Köy panayırı ve yarışmalar olsun mu? | Her mevsim bir şenlik (yarışmalı, ödül kupa ve süs) |
-| 38 | Telefon bildirimleri nasıl olsun? | (soruldu) |
+| 38 | Telefon bildirimleri nasıl olsun? | Oyuncu ayarlasın (varsayılan önemli anlar) |
+| 39 | Dedenin evinin içi oyunda olsun mu? | (soruldu) |
