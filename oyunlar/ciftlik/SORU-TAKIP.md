@@ -70,4 +70,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 65 | Hayvan sayısına sınır olsun mu (ahır kapasitesi)? | Evet, gerçekçi kapasite (kalabalık = stres) |
 | 66 | Paşa'dan başka köpek/kedi olsun mu? | Kedi + ek çoban köpekleri (Paşa lider) |
 | 67 | Kuzu/buzağı biberonla beslensin mi? | Kendiliğinden büyüsün (oyuncu izler) |
-| 68 | Ürün kalitesi (süt, yumurta yıldızları) olsun mu? | (soruldu) |
+| 68 | Ürün kalitesi (süt, yumurta yıldızları) olsun mu? | Evet, 1-5 yıldız kalite |
+| 69 | Piyasa fiyatları oyunda değişsin mi? | (soruldu) |
