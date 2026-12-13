@@ -30,4 +30,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 25 | Hangi hayvanlar ilk sürümde olsun? | Tavuk, inek, koyun, Paşa |
 | 26 | Köylülerle konuşma nasıl olsun? | Seçmeli diyalog |
 | 27 | Görevler nasıl olsun? | Hikâye + günlük siparişler |
-| 28 | Müzik nasıl olsun? | (soruldu) |
+| 28 | Müzik nasıl olsun? | Evrensel + Türk dokunuşu (bağlama, kaval ezgileri) |
+| 29 | Oyun hangi dillerle çıksın? | (soruldu) |
