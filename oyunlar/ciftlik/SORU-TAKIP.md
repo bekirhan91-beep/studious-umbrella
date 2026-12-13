@@ -22,4 +22,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 17 | Hayvanlar nasıl eşleşsin? | İkisi birden (kendiliğinden + istersen veteriner/eş seçimi) |
 | 18 | Yavrular anne-babaya benzesin mi (kalıtım)? | Renk + verim kalıtımı, nadir renkler |
 | 19 | Hayvan pazarı nasıl çalışsın? | Her şey her zaman açık |
-| 20 | Pazarda pazarlık olsun mu? | (soruldu) |
+| 20 | Pazarda pazarlık olsun mu? | Evet, mini pazarlık (ilişkiye bağlı) |
+| 21 | Gerçek parayla oyunda ne satılsın? | (soruldu) |
