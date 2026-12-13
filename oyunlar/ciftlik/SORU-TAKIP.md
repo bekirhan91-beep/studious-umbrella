@@ -86,4 +86,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 81 | Oyuncu hata yapınca geri alma / ipucu olsun mu? | Paşa ve dede uyarsın |
 | 82 | Koyun ırkları ve inek ırkları kaç çeşit olsun? | Yerli + yabancı ırklar |
 | 83 | Melezleme (iki ırkı çiftleştirme) olsun mu? | Evet, gerçek melezleme |
-| 84 | Akrabalı yetiştirme (aynı soydan eşleşme) zarar versin mi? | (soruldu) |
+| 84 | Akrabalı yetiştirme (aynı soydan eşleşme) zarar versin mi? | Evet, uyarı + zayıf yavru riski |
+| 85 | Suni tohumlama olsun mu? | (soruldu) |
