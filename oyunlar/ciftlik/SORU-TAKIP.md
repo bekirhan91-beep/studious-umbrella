@@ -1,0 +1,6 @@
+# Soru takibi (Bekir'e kartla sorulanlar)
+Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne yazılır.
+
+| # | Soru | Cevap |
+|---|---|---|
+| 1 | Hedef oyuncu kim? | (soruldu) |
