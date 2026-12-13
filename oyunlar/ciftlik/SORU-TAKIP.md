@@ -12,4 +12,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 7 | Telefon yatay mı dikey mi tutulsun? | Yatay |
 | 8 | Başlangıç çiftliği ne kadar büyük olsun? | Eski ahırlı orta çiftlik (bakımsız ahır + mera) |
 | 9 | Çiftlik kaç kademede büyüsün? | Kademe yok, 1-100 seviye sistemi |
-| 10 | Yeni araziler nasıl açılsın? | (soruldu) |
+| 10 | Yeni araziler nasıl açılsın? | Seviye + para |
+| 11 | Binalar nasıl yerleştirilsin? | (soruldu) |
