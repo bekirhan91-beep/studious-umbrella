@@ -19,7 +19,11 @@ Son güncelleme: 13 Aralık 2026. Akvaryum oyunu beklemede; şimdi çiftlik.
 - Ses ve hareket onaylandı (16:26): gerçek hayvan kayıtları (her hayvanın sesi biraz farklı), gün içi ses dokusu (sabah horoz, akşam çanlar,
   gece cırcır), bağlama/kaval müzik, hava durumuna göre davranış (yağmurda ağaç altı, karda eşeleme, sıcakta gölge), dokunuş sesleri ve titreşim.
   **Köylülerin Türkçe insan sesi olacak** ve ileride köylülere görevler eklenecek (seslendirme ücretliyse önce fiyat sorulacak).
-- Sıradaki: köylüler ve görevleri, sonra ilerleme zinciri, köy haritası.
+- Köylüler onaylandı (16:27): Muhtar Hüsnü Amca, Fatma Teyze (komşu, siparişler, mandıra tarifleri), Veteriner Selin Hanım, Bakkal Ramazan,
+  Kahveci Osman (dedikodu = fiyat ve tilki ipuçları), Çoban Ali, Mehmet Usta (marangoz), rakip Kadir Ağa (panayır rakibi, sonunda geçilir).
+  **Köylülerle ilişki puanı var** (yardım ettikçe indirim ve özel görev).
+- Başka yapay zekâlara sormak için tek parça özet: `PLAN-OZETI.md`.
+- Sıradaki: ilerleme zinciri ve kademeler, köy haritası.
 - (eski) hayvanların karakteri ve animasyonları. Sonra ilerleme zinciri, köy haritası.
 - Eski liste: (1) arayüz ekranları (ana ekran, hayvan kartı, pazar), (2) ilerleme zinciri ve kademeler, (3) hayvanların karakteri ve animasyonları, (4) köy haritası ve köylüler.
 - Kredi biterse: bu bölümü oku, Bekir'e son sorduğun soruyu hatırlat ve oradan devam et.
@@ -119,6 +123,7 @@ Akvaryum TASARIM.md 6. bölümle aynı: link → Android APK → Google Play kap
 | 13.12.2026 | Akvaryumdaki tüm temel kararlar çiftlik için de geçerli. Ürün satışı, çoban köpeği, yem satın alma (tarla sonra), gerçek TL fiyatları. |
 | 13.12.2026 | Hedef para değil, **çok sevilen bir oyun**. Animasyon ve etkileşimler buna göre. |
 | 13.12.2026 | Detaylı oyun olacak, basit değil. Bekir tüm kararları Claude'a bıraktı (3b). İleride destek ajanları bağlanacak (3c). |
+| 13.12.2026 | 8 köylü karakter ve köylülerle ilişki puanı. |
 | 13.12.2026 | Ses ve hareket planı; köylüler Türkçe konuşacak, sonra görev verecek. |
 | 13.12.2026 | Hayvan huyları, tanıma, sürprizler, arkadaşlık; satılanın arkadaşı üzgün durur (deneme). |
 | 13.12.2026 | Ana ekran taslağı onaylandı; bilgi önce simge, dokununca sayı. |
