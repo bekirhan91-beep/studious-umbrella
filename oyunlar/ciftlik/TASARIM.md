@@ -106,6 +106,17 @@ Bekir ileride oyuna ajanlar bağlayacak: oyuncuların talep ve şikâyetlerini t
 Bu yüzden oyunda baştan bir **"Görüş bildir"** kapısı var: mesajlar şimdilik telefonda kuyrukta (`geribildirim` listesi: id, tarih, tür, metin, durum) bekliyor.
 Mağaza sürümünde bu kuyruk bir sunucuya gönderilecek, ajanlar oradan okuyup cevabı oyuna geri yazacak (oyunda "Cevaplar" kutusu).
 
+## 3d. Gelecek: online ve gelir modeli (karar sonraya, mimari buna açık olacak)
+Bekir: "zaman çok, oyunu kurarken bunları da düşünelim." Seçenekler:
+1. Ücretsiz deneme + tek seferlik tam sürüm; bilgisayar sürümü Steam'de doğrudan satış.
+2. Kozmetik satış: ahır boyası, köpek tasması, özel inek desenleri (avantaj yok).
+3. Ek paketler: arıcılık, at çiftliği, Karadeniz yaylası gibi bölge/hayvan paketleri (bölge seçme kararıyla uyumlu).
+4. Destekçi paketi / sezon kartı: her mevsim yeni şenlik ve kıyafet.
+5. İsteğe bağlı reklam: oyuncu isterse izler, küçük ödül alır. Zorla reklam yok.
+6. **Online damızlık pazarı:** oyuncular birbirine soylu hayvan satar, oyun küçük komisyon alır (genetik sistem bunu değerli yapar).
+Kaçınılacaklar: para karşılığı hızlandırma, gerçek parayla güç satmak.
+Mimari notu: kayıt ve hayvan verisi (genler, soy kütüğü) baştan sunucuya taşınabilir ve hilesiz doğrulanabilir biçimde tasarlanacak; "Görüş bildir" kanalıyla aynı arka uç.
+
 ## 4. Fikir havuzu
 - [ ] Mevsimler (kışın ahır, yazın mera)
 - [ ] Hava durumu (yağmur, kar)
