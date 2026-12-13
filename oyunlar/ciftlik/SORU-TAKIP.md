@@ -38,4 +38,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 33 | Arkadaşların çiftliğini ziyaret olsun mu? | Evet, ileride (internetle) |
 | 34 | Fotoğraf modu olsun mu? | Evet, albüm + paylaş |
 | 35 | İşçi ve çoban tutulabilsin mi? | Evet, maaşlı ve karakterli |
-| 36 | Yaşlanan hayvanlara ne olsun? | (soruldu) |
+| 36 | Yaşlanan hayvanlara ne olsun? | Emeklilik ya da satış (oyuncu seçer) |
+| 37 | Köy panayırı ve yarışmalar olsun mu? | (soruldu) |
