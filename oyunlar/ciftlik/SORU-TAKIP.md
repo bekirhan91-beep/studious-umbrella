@@ -8,4 +8,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 3 | Oyunun hikâyesi nasıl başlasın? | (soruldu) |
 | 4 | Oyun kapalıyken çiftlikte zaman aksın mı? | Tam gerçekçi aksın (girmezsen acıkır, hastalanır, verim düşer) |
 | 5 | Kamera ve oyuncu karakteri nasıl olsun? | İkisi arasında geçiş (kuş bakışı + karakterle yürüme) |
-| 6 | Grafik tarzı nasıl olsun? | (soruldu) |
+| 6 | Grafik tarzı nasıl olsun? | Yarı gerçekçi, sıcak 3D |
+| 7 | Telefon yatay mı dikey mi tutulsun? | (soruldu) |
