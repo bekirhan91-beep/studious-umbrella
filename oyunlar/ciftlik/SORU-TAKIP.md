@@ -63,7 +63,7 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 58 | Veteriner nasıl çalışsın? | İkisi birden (basit işler oyuncu, teşhis veteriner) |
 | 59 | Yem nasıl verilsin? | İkisi birden (elle→otomatik + rasyon ayarı) |
 | 60 | Çiftlik temizliği (gübre, ahır) nasıl olsun? | Temizlik + gübre değerli (tarla, satış, biyogaz) |
-| 61 | Traktör ve araçlar oyunda olsun mu? | İkisi de (sürülebilir + otomatik) |
+| 61 | Traktör ve araçlar oyunda olsun mu? | İkisi de → sonra değişti: sadece otomatik (sürme yok) |
 | 62 | Köyde para dışı yardımlaşma (imece) olsun mu? | Hayır, her şey parayla (işçi tutulur) |
 | 63 | Kredi / borç alma oyunda olsun mu? | Banka altyapısı olsun, şimdilik kredi vermesin |
 | 64 | Oyun saati ve uyku: karakter uyusun mu? | Hayır, enerji yok |
@@ -79,7 +79,7 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 74 | Elektrik / enerji (jeneratör, güneş paneli) olsun mu? | Evet, fatura + güneş + biyogaz |
 | 75 | Devlet destekleri ve evrak işleri (küpe, kayıt) olsun mu? | Hafif ve eğlenceli |
 | 76 | Köy haritasında hangi yerler olsun? | Sadece yemci + muhtar açık, gerisi zamanla |
-| 77 | Köyde nasıl gezilsin (yürüyerek, araçla, harita)? | Yürü veya sür, sonra hızlı yolculuk |
+| 77 | Köyde nasıl gezilsin (yürüyerek, araçla, harita)? | Yürü veya sür → sonra değişti: haritadan dokun |
 | 78 | Oyunda gizli şeyler / sürprizler olsun mu? | Evet, dedenin sırları |
 | 79 | Hayvanlara isim verilsin mi, nasıl? | Otomatik isim (sonra değiştirilebilir) |
 | 80 | Oyun içi takvim ve özel günler (bayram, Kurban) nasıl olsun? | Bayram havası da olsun (kesim yok) |
@@ -97,6 +97,6 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 92 | Tecrübe puanı (XP) nereden gelsin? | Her emekten biraz (sevmek dahil) |
 | 93 | Hayvanlar oyuncuyu tanısın mı (yaklaşınca koşup gelsin)? | Tanıma olmasın |
 | 94 | Gece çiftlik nasıl görünsün (fener, ay ışığı)? | Loş ve şirin |
-| 95 | Kontroller Hay Day gibi dokun-sürükle mi olsun? | Evet, Hay Day gibi (yürüme/sürme isteğe bağlı ek) |
+| 95 | Kontroller Hay Day gibi dokun-sürükle mi olsun? | Evet, Hay Day gibi; yürüme ve sürme yok |
 | 96 | Sipariş panosu (köylü siparişleri) nasıl olsun? | İkisi birden (köylü panosu + süt kamyonu) |
 | 97 | Hasat nasıl yapılsın (orak, biçerdöver)? | (soruldu) |
