@@ -76,4 +76,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 71 | Hayvan hırsızlığı / tehlikeler (tilki dışında) olsun mu? | Kurt + hayvan hırsızı (çit, kilit, kamera, köpekler korur) |
 | 72 | Çiftliği süsleme (çiçek, çit, yol) olsun mu? | Evet, süs + güzellik puanı |
 | 73 | Su kaynağı (kuyu, çeşme, sulama) oyunda önemli olsun mu? | Evet, su da yönetilsin |
-| 74 | Elektrik / enerji (jeneratör, güneş paneli) olsun mu? | (soruldu) |
+| 74 | Elektrik / enerji (jeneratör, güneş paneli) olsun mu? | Evet, fatura + güneş + biyogaz |
+| 75 | Devlet destekleri ve evrak işleri (küpe, kayıt) olsun mu? | (soruldu) |
