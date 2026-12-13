@@ -21,4 +21,5 @@ Sıra: sorular.html grupları. Her cevap buraya ve TASARIM karar günlüğüne y
 | 16 | Hastalıklar ne kadar detaylı olsun? | Bekir karar veremedi; varsayılan: gerçek hastalıklar, sade dil, veteriner tedavi eder (testten sonra değişebilir) |
 | 17 | Hayvanlar nasıl eşleşsin? | İkisi birden (kendiliğinden + istersen veteriner/eş seçimi) |
 | 18 | Yavrular anne-babaya benzesin mi (kalıtım)? | Renk + verim kalıtımı, nadir renkler |
-| 19 | Hayvan pazarı nasıl çalışsın? | (soruldu) |
+| 19 | Hayvan pazarı nasıl çalışsın? | Her şey her zaman açık |
+| 20 | Pazarda pazarlık olsun mu? | (soruldu) |
