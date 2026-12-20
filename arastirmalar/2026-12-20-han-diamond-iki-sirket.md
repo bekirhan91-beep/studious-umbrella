@@ -16,7 +16,7 @@
 ## 1. Şirketler kim? (Bekir'in kayıtlarından)
 
 ### A) Han Diamond Elmaslı Kesiciler (Bilal Balandı)
-- 2018 tarihli bir tedarikçi yazısında firma "**BİLAL BALANDI - HAN DİAMOND**" olarak geçiyor; adres Veysel Karani Mah. 1141 Sk. No: 53/A, İkinci Küçük Sanayi Sitesi, Merkez/Afyon. Yani babanın adına kurulu şahıs firması gibi görünüyor. (Drive: "BİLAL BALANDI - HAN DİAMOND.PDF", Linde Gaz, 7 Ekim 2018)
+- 2018 tarihli bir tedarikçi yazısında firma "**BİLAL BALANDI - HAN DİAMOND**" olarak geçiyor; eski adres Veysel Karani Mah. 1141 Sk. No: 53/A, İkinci Küçük Sanayi Sitesi. 18.12.2026 tarihli Baymet sipariş formunda güncel adres **OSB 4. Cad. 2. Sk. No:5, Merkez/Afyon** (vergi dairesi Kocatepe). Yani babanın adına kurulu şahıs firması gibi görünüyor. (Drive: "BİLAL BALANDI - HAN DİAMOND.PDF", Linde Gaz, 7 Ekim 2018)
 - Webde tek kayıt: Foursquare'de "HAN DIAMOND ELMASLI KESİCİLER" (çalışma alanı kategorisi). Sayfa otomatik okunamadı. [Foursquare](https://tr.foursquare.com/v/han-diamond-elmasli-kesiciler/572b0588498e1bf8ccea6cd0)
 
 ### B) Han Diamond Pazarlama Sanayi Ticaret Ltd. Şti. (Bekir)
