@@ -90,3 +90,23 @@ Kur: işlem günü TCMB kuru kullanılır.
 - Çin-Türkiye tren yükü kilo fiyatı.
 - Elmas tozu için TSE/CE benzeri bir ithalat denetimi olup olmadığı.
 - Kurye sigorta oranı.
+
+## 8. İnternetten bulunan gümrük müşavirleri (20 Aralık 2026, iletişime geçilmedi)
+İnternette "sentetik elmas / aşındırıcı" konusunda özel deneyim yazan bir müşavir bulunamadı. Aradığında bunu ilk soru olarak sor.
+
+| Firma | Merkez | Afyon bağlantısı | İletişim | Neden listede |
+|---|---|---|---|---|
+| BİRLİK Gümrük Müşavirliği Hizmetleri Ltd. Şti. | İzmir (Alsancak), 2002'den beri | **Afyon irtibat bürosu var** (sitede yazıyor) | 0232 464 68 38 · info@birlikgumruk.com.tr · [site](https://www.birlikgumruk.com.tr/) | Afyon'a en yakın; ithalat, hava kargo, teşvik belgesi işleri |
+| Gözdem Gümrük Müşavirliği | İzmir (Alsancak) | "Afyon gümrük müşavirliği" sayfası var, Afyon'da fiziki ofis net değil | WhatsApp +90 507 521 17 28 · info@gozdemgumrukleme.com · [site](https://gozdemgumrukleme.com/afyon-gumruk-musavirligi/) | Posta ve hızlı kargo işlemleri, dahilde işleme (DİİB) yapıyor |
+| Ünsped Gümrük Müşavirliği ve Lojistik A.Ş. (UGM) | İstanbul (Bağcılar), 1981'den beri | Afyon şubesi görünmüyor | 444 99 81 · info@ugm.com.tr · [site](https://ugm.com.tr/en/institutional) | Büyük firma; kurye işleri, **gümrük laboratuvar analizi** ve tarife danışmanlığı var (GTİP sorusu için iyi) |
+| ÜNG Gümrük Müşavirliği A.Ş. | Bulunamadı | "Afyonkarahisar gümrük müşaviri" aramasında çıkıyor, teyit edilmedi | [Facebook](https://www.facebook.com/unggumruk/) | Sayfa otomatik açılamadı |
+
+**Başka kolay yollar:**
+- Kurye firmasının (DHL, FedEx, UPS) kendi gümrükleme hizmeti: küçük gönderide en pratik yol; vergiyi ödeyip sana faturalıyorlar. [DHL](https://www.dhl.com/discover/tr-tr/ship-with-dhl/import-with-dhl/customs-clearance-and-restrictions)
+- Afyon Ticaret ve Sanayi Odası ya da Afyon'da ithalat yapan mermer/makine firmalarından tavsiye iste.
+
+**Müşavire sorulacaklar:**
+1. Sentetik elmas testere tanesi için GTİP 7104 mü, 7105.10 mu? Gümrük vergisi ve ilave gümrük vergisi oranı ne?
+2. Hızlı kargo ile gelen 1.500 € üstü ticari gönderide ücretiniz ne kadar?
+3. İthalat için ek bir izin, TSE veya laboratuvar kontrolü gerekir mi?
+4. İleride segment ihracatı için DİİB işine bakar mısınız?
