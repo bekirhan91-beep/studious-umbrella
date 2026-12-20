@@ -83,7 +83,7 @@ Kur: işlem günü TCMB kuru kullanılır.
 > Please quote DAP Türkiye by DHL/FedEx express, and tell us the price for samples (about 100-200 ct of each size).
 > Payment: Trade Assurance or T/T.
 > Thank you,
-> [İsim] – [Şirket unvanı], Afyonkarahisar, Türkiye
+> Bekirhan Balandı – Han Diamond Pazarlama San. Tic. Ltd. Şti., Afyonkarahisar, Türkiye
 
 ## Bulunamayanlar
 - 7105.10 / 7104 için Türkiye gümrük vergisi ve İGV oranı (resmi sayfalara otomatik erişilemedi).
