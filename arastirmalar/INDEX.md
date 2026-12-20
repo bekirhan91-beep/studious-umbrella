@@ -14,3 +14,4 @@ Her araştırma bir satır. Ajanlar yeni bir işe başlamadan önce burada arar.
 | 2026-12-01 | Keşif: Trendyol API v2 ve diğerleri | kesif, trendyol, n8n, eski-ofis | n8n yetki hatası büyük ihtimalle Trendyol API v2 geçişinden. | [dosya](2026-12-01-kesif-1.md) |
 | 2026-12-01 | Keşif 2: elmas segment vergisi, yapay zekâ | kesif, han-diamond, eski-ofis | ABD, Çin elmas segment testerelerine anti-damping vergisini 5 yıl uzattı. | [dosya](2026-12-01-kesif-2.md) |
 | 2026-12-02 | Keşif: ITC kararı, akvaryum, tarih | kesif, han-diamond, eski-ofis | ITC 30 Ekim'de kararı onayladı, Çin segmentine vergi sürüyor. | [dosya](2026-12-02-kesif.md) |
+| 2026-12-20 | Han Diamond Pazarlama ve Elmaslı Kesiciler (iki ayrı şirket) | han-diamond, pazarlama, segment, fuar, kobalt | İkisi de webde görünmüyor, "Han Diamond" aramasını İstanbul'daki kuyumcu alıyor; işlenmiş mermer ihracatı düşüyor, kobalt riski var, ABMF 16-19 Haziran 2027. | [dosya](2026-12-20-han-diamond-iki-sirket.md) |

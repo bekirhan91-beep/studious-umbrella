@@ -19,7 +19,9 @@
 
 ## İşler
 ### Han Diamond (elmaslı mermer kesiciler)
-- HAN DİAMOND PAZARLAMA SAN. TİC. LTD. ŞTİ. (Afyon, muhasebe Paraşüt) ve babasının şirketi. Pratikte tek iş, raporlarda ayrılmaz.
+- **İki ayrı şirket (Bekir, 20 Aralık 2026): raporlarda ayrı tut.**
+  - HAN DİAMOND PAZARLAMA SAN. TİC. LTD. ŞTİ. (Bekir'in, Afyon; Enpara Şirketim, İş Bankası, Paraşüt).
+  - Han Diamond Elmaslı Kesiciler (babası Bilal Balandı adına; İkinci Küçük Sanayi Sitesi, Afyon).
 - Bölgeler: İscehisar, Afyon OSB, Denizli, Akdeniz. Bekir sahada pazarlamacı, 2 Ford Transit.
 - Tedarikçi Baymet (Ender). Rakipler: Verona, Trolit, Interflash, Stella, Monte Bianco.
 - Kısaltmalar: skt=soketleme, bls=balans, k.k=köprü kesme, yty=yatay, dky=dikey.
